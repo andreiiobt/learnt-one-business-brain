@@ -12,6 +12,8 @@
 
 Substitute your own customer, project or source. You can also ask the assistant to walk through this with the fictional studio.
 
+**Pasting a message?** Include the sender or business, the original wording and the source if you have it. For a manual intake without a provider ID, the assistant checks existing records, assigns one local ID and returns it with the draft. Use that ID for a retry or correction. If the same sender makes another request, check whether it is a new job before merging it.
+
 ## From input to finished work
 
 1. **[index work](../skills/index-work/SKILL.md)** — Capture the enquiry once using the original ID. Link its customer and project. Ask if the identity is ambiguous.

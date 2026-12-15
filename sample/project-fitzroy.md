@@ -7,7 +7,7 @@ Owner: Riley
 Status: quote sent  
 Last checked: 2026-12-15
 
-Jo Chen at Northside Studio wants a new retail counter. [person-jo-chen](people.md) · [enquiry-q104](enquiry-q104.md).
+Jo Chen at Northside Studio wants a new retail counter. [person-jo-chen](person-jo-chen.md) · [company-northside](company-northside.md) · [enquiry-q104](enquiry-q104.md).
 
 **Commitment:** Riley said they would confirm installation availability after checking the crew. Friday remains open. [source-thread-104](thread-104.md)
 

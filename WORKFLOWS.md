@@ -2,7 +2,7 @@
 
 Choose the row that sounds like today. Open its card, copy **Say this to start**, and add your own message, notes or project name. The assistant follows the skills in order and shows the result. You can also say **“Help me choose a workflow”**. It will ask one question if your goal is unclear.
 
-**First time?** [Teach the brain one job](workflows/first-task.md). **Want a five-minute practice run?** Use the [quote follow-up walkthrough](#try-one-in-five-minutes).
+**First time?** [Start with the working demo or your own task](START.md). **Want a five-minute practice run?** Use the [quote follow-up walkthrough](#try-one-in-five-minutes).
 
 | When this happens | Start this workflow | What you leave with |
 |---|---|---|

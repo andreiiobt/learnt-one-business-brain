@@ -2,6 +2,8 @@
 
 Start with a single, known item. “Connect my tools” works better when you can finish the sentence “so I can find **this**.” Claude Code and Codex can already read your local Markdown CRM and draft an email in your folder. MCP gives your assistant a way to use an app you authorise.
 
+**First connection without a business account:** [try a live Lovable documentation search](first-connection.md). When you have a specific business job ready, use [the connected work recipes](connected-jobs.md).
+
 ## Connect one app
 
 1. Choose a tool below and a fictional item in an account you control. For the workshop, a local copy of the [sample thread](../sample/thread-104.md) works without connecting anything.

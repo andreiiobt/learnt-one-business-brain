@@ -1,6 +1,6 @@
 # My business brain
 
-[Start or resume setup](business/onboarding.md) · [My business brief](business/brief.md) · [How I like things written](business/voice.md)
+[Start my brain](START.md) · [My setup checkpoint](business/onboarding.md) · [My business brief](business/brief.md) · [How I like things written](business/voice.md)
 
 | What do I need? | Open |
 |---|---|

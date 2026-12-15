@@ -2,6 +2,8 @@
 
 Start with one job the owner wants someone to finish. Keep customer records in the private brain. Copy only the public or fictional material needed by the project.
 
+To look up current project instructions from the assistant, run [the live documentation lookup](first-connection.md).
+
 ## Start a new project
 
 1. Ask the brain to write a three-sentence brief naming the user, their action and what success looks like. Select one screen and one example input. Open a project in your own Lovable account.

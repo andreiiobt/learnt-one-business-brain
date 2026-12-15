@@ -5,7 +5,7 @@ Kind: enquiry
 Intake key: test-form / wattle-demo / submission-104  
 Stage: quote sent  
 Owner: Riley  
-Related: [project-fitzroy](project-fitzroy.md), [person-jo-chen](people.md)
+Related: [project-fitzroy](project-fitzroy.md), [person-jo-chen](person-jo-chen.md)
 
 | Date | Interaction | Evidence |
 |---|---|---|

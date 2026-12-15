@@ -4,6 +4,7 @@ If you want help from start to finish, [choose a workflow](WORKFLOWS.md). For on
 
 | Skill | When to use it | Bring | What you get | See it in a workflow |
 |---|---|---|---|---|
+| [Start my brain](skills/start/SKILL.md) | You want a first result or to resume work | A task, or ask for the demo | A real first action or a worked example | [Start here](START.md) |
 | [Set up or resume my brain](skills/onboard/SKILL.md) | First use, or halfway through the interview | A job you did this week | A saved brief, voice sample and checkpoint | [Teach the brain one job](workflows/first-task.md) |
 | [Teach my preferences](skills/voice-and-memory/SKILL.md) | You correct wording or make a lasting decision | Your edit and where it applies | A scoped example or decision | [Teach the brain one job](workflows/first-task.md) |
 | [Make a job repeatable](skills/weekly-task/SKILL.md) | You do the same job regularly | One input and an example of success | A reusable brief tested on a second input | [Teach the brain one job](workflows/first-task.md) |

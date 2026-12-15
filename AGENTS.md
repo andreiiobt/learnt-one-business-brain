@@ -1,5 +1,5 @@
 # Working in this Business Brain
 
-For “what should I use?” and multi-step jobs, consult [the participant workflow chooser](WORKFLOWS.md). Follow the matching playbook and use its linked skills in sequence.
+For “Start my brain”, “Show me it working” or resuming a named job, run the [start skill](skills/start/SKILL.md). For “what should I use?” and multi-step jobs, consult [the participant workflow chooser](WORKFLOWS.md). Follow the matching playbook and use its linked skills in sequence.
 
 Follow [the shared operating instructions](OPERATING.md) when using this kit. Open the relevant skill from [the shared skill directory](SKILLS.md) before carrying out its workflow. Start or resume setup using [the onboarding skill](skills/onboard/SKILL.md).
