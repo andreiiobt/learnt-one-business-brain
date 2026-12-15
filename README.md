@@ -9,6 +9,8 @@ What work would you happily hand off tomorrow? Bring one example. In about 15 mi
 3. **Say “Let’s set up my brain.”** Expect one question about work you actually do. Answer like you would a colleague. “Skip”, “change that” and “let’s finish tomorrow” all work.
 4. **Try the result.** Ask for a first draft, change one line and tell the assistant why. Close the chat, reopen the same folder and ask “Show me the example that taught you how I write.” Open the file it names.
 
+**After setup, [choose a workflow](WORKFLOWS.md).** Pick the job you recognise, paste its opening request and follow it to a finished result. For a quick rehearsal, [follow up a quote](workflows/quote-follow-up.md) using the fictional studio. The workflow cards and skills are already in this folder.
+
 [See a first conversation](guides/first-conversation.md) to hear how setup and resuming should feel.
 
 **Workshop or practice?** [Walk through the fictional fit-out](sample/README.md) if you’d like to try it before adding your business. [Run the workshop exercise](guides/workshop.md) for the 35-minute partner activity.

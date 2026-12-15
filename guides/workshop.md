@@ -11,4 +11,6 @@ Bring one recurring job and an anonymised input. The exercise uses the assistant
 
 **After lunch:** use the [Lovable guide](lovable.md). Show a partner one action, its result, a retry and one improvement. If a provider is unavailable, use the [sample test brief](../sample/lovable.md) for a tabletop run and record that the live test remains open.
 
+**Practise the handoff:** choose one [workflow card](../WORKFLOWS.md). Have your partner read only its opening prompt and supplied input. Compare their output with the card’s “Done when” check.
+
 **Before leaving:** write when you will use the brain next and what you will ask it to produce. Open [Monday morning](monday.md).

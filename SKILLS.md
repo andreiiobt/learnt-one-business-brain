@@ -1,21 +1,27 @@
-# What would you like to do?
+# Choose one skill
 
-Say the request in your own words in Claude Code or Codex. Both use the same files. For setup, pick the first row.
+If you want help from start to finish, [choose a workflow](WORKFLOWS.md). For one specific job, use the table below. The **bring** column tells you what the assistant needs; if the brain already contains it, give the project or customer name.
 
-| Try saying | Skill |
-|---|---|
-| “Let’s set up my brain.” | [onboard](skills/onboard/SKILL.md) |
-| “That sounds like an ad. I’d just say “Happy to talk it through.”” | [voice and memory](skills/voice-and-memory/SKILL.md) |
-| “Index this quote and link it to the right job.” | [index work](skills/index-work/SKILL.md) |
-| “What did we promise Jo about Friday?” | [find evidence](skills/find-evidence/SKILL.md) |
-| “Help me get my weekly update out faster.” | [weekly task](skills/weekly-task/SKILL.md) |
-| “Who needs a follow-up today?” | [pipeline](skills/pipeline/SKILL.md) |
-| “Draft a reply to the last message on the fit-out.” | [email desk](skills/email-desk/SKILL.md) |
-| “What do I need before my meeting with Jo?” | [meeting and day](skills/meeting-and-day/SKILL.md) |
-| “Turn what you know about my business into a one-page brand brief.” | [brand brief](skills/brand-brief/SKILL.md) |
-| “Give me three logo directions for the studio.” | [logo studio](skills/logo-studio/SKILL.md) |
-| “Make a website brief for my shop fit-out business.” | [website](skills/website/SKILL.md) |
-| “Where does my website enquiry go next?” | [funnel](skills/funnel/SKILL.md) |
-| “Help me improve the enquiry form in my Lovable project.” | [lovable project](skills/lovable-project/SKILL.md) |
-| “Can my assistant find a document in Google Drive?” | [connect tools](skills/connect-tools/SKILL.md) |
-| “Hand over the Fitzroy project to my colleague.” | [project handover](skills/project-handover/SKILL.md) |
+| Skill | When to use it | Bring | What you get | See it in a workflow |
+|---|---|---|---|---|
+| [Set up or resume my brain](skills/onboard/SKILL.md) | First use, or halfway through the interview | A job you did this week | A saved brief, voice sample and checkpoint | [Teach the brain one job](workflows/first-task.md) |
+| [Teach my preferences](skills/voice-and-memory/SKILL.md) | You correct wording or make a lasting decision | Your edit and where it applies | A scoped example or decision | [Teach the brain one job](workflows/first-task.md) |
+| [Make a job repeatable](skills/weekly-task/SKILL.md) | You do the same job regularly | One input and an example of success | A reusable brief tested on a second input | [Teach the brain one job](workflows/first-task.md) |
+| [Index or refresh work](skills/index-work/SKILL.md) | A source arrives, changes or moves | File, link or original item ID | A linked source card and refresh receipt | [Connect and index an app](workflows/connect.md) |
+| [Check what was agreed](skills/find-evidence/SKILL.md) | You need an exact price, date or promise | Customer, project or question | A dated answer linked to evidence | [Follow up a quote](workflows/quote-follow-up.md) |
+| [Manage my local CRM](skills/pipeline/SKILL.md) | An enquiry arrives or follow-up is due | Source ID, company and last contact | One record with owner and next action | [Handle a new enquiry](workflows/new-enquiry.md) |
+| [Draft customer email](skills/email-desk/SKILL.md) | An incoming message or quote needs a reply | Thread, recipient and purpose | An unsent reply in your voice | [Follow up a quote](workflows/quote-follow-up.md) |
+| [Prepare a brief or recap](skills/meeting-and-day/SKILL.md) | A meeting, morning or weekly review is due | Notes, people or review period | A prioritised brief or recap with actions | [Turn a meeting into follow-up](workflows/meeting.md) |
+| [Understand my customers](skills/customer-language/SKILL.md) | You need evidence for a message or offer | Selected enquiries, calls or reviews | Customer wording and source-backed findings | [Turn customer evidence into an offer](workflows/offer.md) |
+| [Clarify my offer](skills/offer-design/SKILL.md) | Prospects ask what is included | Current offer and one buyer question | A clear offer with terms to confirm | [Turn customer evidence into an offer](workflows/offer.md) |
+| [Define my brand](skills/brand-brief/SKILL.md) | You are briefing a designer or writer | Offer, customers and real examples | An owner-reviewable brand brief | [Build a brand and logo brief](workflows/brand.md) |
+| [Create logo directions](skills/logo-studio/SKILL.md) | You have a brief and real placements | Brand brief and smallest use case | Three concepts, prompts and export checklist | [Build a brand and logo brief](workflows/brand.md) |
+| [Plan my website](skills/website/SKILL.md) | You need to decide what goes on a site | Audience, offer and primary action | Page map and build brief | [Write and build a business website](workflows/website.md) |
+| [Write the actual page](skills/page-copy/SKILL.md) | You know what the page must achieve | Page purpose, voice and approved claims | Ready-to-review copy and button text | [Write and build a business website](workflows/website.md) |
+| [Map the enquiry journey](skills/funnel/SKILL.md) | A click needs to become a managed lead | Entry point, form and destination | Field map, confirmation and test cases | [Connect a form to the pipeline](workflows/funnel.md) |
+| [Diagnose drop-off](skills/conversion-review/SKILL.md) | An existing page underperforms | Journey and observations or counts | One prioritised improvement and baseline | [Improve an existing Lovable project](workflows/optimise.md) |
+| [Build or revise in Lovable](skills/lovable-project/SKILL.md) | You have a first screen or change to test | Project brief or current preview | Build prompt and observed test record | [Improve an existing Lovable project](workflows/optimise.md) |
+| [Choose and connect an app](skills/connect-tools/SKILL.md) | A task needs selected external data | App, account and known test item | Verified lookup or manual fallback | [Connect and index an app](workflows/connect.md) |
+| [Prepare a handover](skills/project-handover/SKILL.md) | Someone else needs to run a job | Project, recipient and next action | A separate, checked project pack | [Hand a project to someone else](workflows/handover.md) |
+
+**Use a shortcut if you like.** Each linked skill has a project shortcut formed from its folder name. For example, use `/learnt-email-desk` in Claude Code or `$learnt-email-desk` in Codex. All the instructions are included in the folder. [How the skills were selected](guides/skill-sources.md)

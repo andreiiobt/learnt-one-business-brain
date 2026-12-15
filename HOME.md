@@ -4,6 +4,7 @@
 
 | What do I need? | Open |
 |---|---|
+| What should I use for this job? | [Choose a workflow](WORKFLOWS.md) or [use one skill](SKILLS.md) |
 | Where did I leave things? | [Active projects and pipeline](records/index.md#projects-and-pipeline) |
 | Who needs something from me? | [Next actions](records/index.md#next-actions) |
 | What changed or needs a decision? | [Last refresh and open questions](inbox/review.md) |

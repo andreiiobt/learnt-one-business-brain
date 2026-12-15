@@ -10,6 +10,6 @@
 
 **Restore one file.** Make a copy of the current folder first. Recover the affected file from a dated backup or Git history, review its contents and ask “Rebuild my indexes.” Use the stable record ID to verify the original links.
 
-**Take a kit update.** Download the new release beside your folder. Compare skills, guides and operating instructions. Copy only the updates you want after reviewing any edits you made there. Keep your business, records, sources, inbox and current home page. Test the first task in a fresh chat.
+**Take a kit update.** Download the new release beside your folder. Compare skills, workflows, the SKILLS.md and WORKFLOWS.md directories, guides and operating instructions. Include the matching hidden .agents/skills and .claude/skills folders if taking updated shortcuts. Copy only the updates you want after reviewing any edits you made there. Keep your business, records, sources, inbox and current home page. Test the first task in a fresh chat.
 
 **Hand work to someone else.** Say “Prepare a handover for this project.” Review the separate pack, recipient and access to its evidence links before you send it.

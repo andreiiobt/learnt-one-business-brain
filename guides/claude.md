@@ -6,6 +6,7 @@ You need a computer, an internet connection and Claude Code access through your 
 2. Install Claude Code for your operating system using the official quickstart. On Windows follow its Windows prerequisites. Open Terminal on Mac or PowerShell on Windows in the extracted folder. A handy route is opening the folder in your terminal from Finder or choosing **Open in Terminal** in File Explorer. You can also type `cd `, drag the folder into the terminal, then press Enter. Use quotes around a path containing spaces.
 3. Run `claude`. Sign in using the prompts. If shown a folder trust prompt, check it names your extracted private brain. In Claude Desktop with the Code tab available, you can instead choose a **local** session and select the same folder.
 4. Say **“Let’s set up my brain.”** The assistant should ask about one piece of work. After an answer, ask “Show me where you saved that.” Open the onboarding checkpoint and inspect it.
+   After setup, type `/learnt-workflows` or say “Help me choose a workflow.” Project skills ship inside the extracted folder. If the shortcut is missing, open the folder containing this kit’s README in a fresh session and ask the assistant to read WORKFLOWS.md.
 5. Next day, open the same folder and start a fresh Claude Code chat. Say **“Where were we?”** If the first reply seems generic, say “Read CLAUDE.md in this folder, then resume my brain.” If edits are unavailable, check the selected folder and its write permission.
 
 [Claude Code quickstart](https://code.claude.com/docs/en/quickstart) · [Return home](../HOME.md)
