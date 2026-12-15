@@ -1,0 +1,13 @@
+# My business brain
+
+[Start or resume setup](business/onboarding.md) · [My business brief](business/brief.md) · [How I like things written](business/voice.md)
+
+| What do I need? | Open |
+|---|---|
+| Where did I leave things? | [Active projects and pipeline](records/index.md#projects-and-pipeline) |
+| Who needs something from me? | [Next actions](records/index.md#next-actions) |
+| What changed or needs a decision? | [Last refresh and open questions](inbox/review.md) |
+| Where did that come from? | [Source register](sources/register.md) and [sources by app](records/index.md#sources-by-app) |
+| What have I approved? | [Decisions and assets](records/index.md#decisions-and-assets) |
+
+Try “Show my open projects”, “What did we agree with this customer?” or “Give me a two-line briefing before my meeting.”
