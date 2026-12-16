@@ -1,5 +1,7 @@
 # Open in Codex
 
+**At the workshop?** Open your extracted brain folder in Codex or Claude Code and say **“Start my workshop.”** Follow [the day](../guides/workshop.md) from your role and goal to a refreshed website and one app. Say **“Resume my workshop”** in the same folder to continue.
+
 You need a computer, an internet connection and a supported ChatGPT account or your own billed API access. Select the account you intend to use for workshop work.
 
 1. On **Mac**, double-click the ZIP in Finder. On **Windows**, right-click in File Explorer and choose **Extract All**. Move the extracted folder to a private, memorable location.

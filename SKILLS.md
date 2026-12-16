@@ -4,6 +4,7 @@ If you want help from start to finish, [choose a workflow](WORKFLOWS.md). For on
 
 | Skill | When to use it | Bring | What you get | See it in a workflow |
 |---|---|---|---|---|
+| [Guide my workshop](skills/workshop/SKILL.md) | Start or resume the workshop | Your role and an ambition | Tracked goal, website refresh, app and follow-up | [Follow the day](guides/workshop.md) |
 | [Start my brain](skills/start/SKILL.md) | You want a first result or to resume work | Your own introduction | A conversation about your role or a resumed project | [Start here](START.md) |
 | [Set up or resume my brain](skills/onboard/SKILL.md) | First use, or halfway through the interview | Your position in the business | A personal profile and checkpoint | [Build your personal profile](workflows/first-task.md) |
 | [Show me what’s possible](skills/possibilities/SKILL.md) | You want a bigger idea or more business | An ambition or a customer you want more of | A tailored concept, usable draft and trial | [Turn an ambition into a test](workflows/possibilities.md) |

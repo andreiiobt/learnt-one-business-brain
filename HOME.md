@@ -1,5 +1,7 @@
 # My business brain
 
+**At the workshop?** Open your extracted brain folder in Codex or Claude Code and say **“Start my workshop.”** Follow [the day](guides/workshop.md) from your role and goal to a refreshed website and one app. Say **“Resume my workshop”** in the same folder to continue.
+
 [Start my brain](START.md) · [My setup checkpoint](business/onboarding.md) · [My business brief](business/brief.md) · [How I like things written](business/voice.md)
 
 | What do I need? | Open |

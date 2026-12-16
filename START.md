@@ -1,5 +1,7 @@
 # Start with an introduction
 
+**At the workshop?** Open your extracted brain folder in Codex or Claude Code and say **“Start my workshop.”** Follow [the day](guides/workshop.md) from your role and goal to a refreshed website and one app. Say **“Resume my workshop”** in the same folder to continue.
+
 Open the extracted folder in [Claude Code](guides/claude.md) or [Codex](guides/codex.md). Say **“Start my brain.”**
 
 > Tell me a little about yourself. What’s your role in the business?

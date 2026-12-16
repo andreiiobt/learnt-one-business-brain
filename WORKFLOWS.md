@@ -1,5 +1,7 @@
 # Which job is in front of you?
 
+**At the workshop?** Open your extracted brain folder in Codex or Claude Code and say **“Start my workshop.”** Follow [the day](guides/workshop.md) from your role and goal to a refreshed website and one app. Say **“Resume my workshop”** in the same folder to continue.
+
 Choose the row that sounds like today. Open its card, copy **Say this to start**, and add your own message, notes or project name. The assistant follows the skills in order and shows the result. You can also say **“Help me choose a workflow”**. It will ask one question if your goal is unclear.
 
 **First time?** [Introduce yourself and your role](START.md). You can share an ambition at any point, even halfway through setup.

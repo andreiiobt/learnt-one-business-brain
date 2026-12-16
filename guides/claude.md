@@ -1,5 +1,7 @@
 # Open in Claude Code
 
+**At the workshop?** Open your extracted brain folder in Codex or Claude Code and say **“Start my workshop.”** Follow [the day](../guides/workshop.md) from your role and goal to a refreshed website and one app. Say **“Resume my workshop”** in the same folder to continue.
+
 You need a computer, an internet connection and Claude Code access through your own account. Check your plan or billing choice before using an API account. The brain itself has no service fee.
 
 1. On **Mac**, double-click the workshop ZIP in Finder. On **Windows**, right-click it in File Explorer and choose **Extract All**. Move the extracted folder somewhere private you can find again, such as Documents.

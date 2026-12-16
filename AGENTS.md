@@ -1,5 +1,7 @@
 # Working in this Business Brain
 
+For “Start my workshop”, “Resume my workshop”, “Join activity”, “Show my progress” or “Review my workshop goal”, run [workshop](skills/workshop/SKILL.md). During a workshop keep this skill in charge of activity prompts, progress, “Next activity”, “I’m stuck” and “Where were we?”. Check the active project in the [index](records/index.md) on return. Invoke the website or app skill for the current step only. Honour unrelated direct requests without losing the checkpoint.
+
 Apply [the hygiene checks](HYGIENE.md) before collecting input, recording durable facts or taking an external action. They apply to every workflow, shortcut and resumed session. For “Check my brain hygiene”, run the review in that guide on the named project or the current active work. Keep an unresolved claim open and continue with the supported work.
 
 For “Build my funnel”, a quiz, a lead magnet or a quote journey, use [funnel](skills/funnel/SKILL.md). For “Build my app”, a portal, an internal tool or a combined funnel and app, use [app builder](skills/app-builder/SKILL.md). These build requests take priority over a general website, Framer reference or Lovable link. Extend the existing site in Lovable and use its design and business records where appropriate.

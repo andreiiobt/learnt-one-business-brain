@@ -1,5 +1,9 @@
 # Learnt.one Business Brain
 
+**[Download the complete workshop day](https://github.com/andreiiobt/learnt-one-business-brain/releases/latest/download/Learnt.one-Workshop-Day.zip)** for the interactive workbook, presenter, practice app and brain. Extract the ZIP and open **Start here.html**.
+
+**At the workshop?** Open your extracted brain folder in Codex or Claude Code and say **“Start my workshop.”** Follow [the day](guides/workshop.md) from your role and goal to a refreshed website and one app. Say **“Resume my workshop”** in the same folder to continue.
+
 Introduce yourself, then tell the brain what you’d love to make possible. “I want more weekday bookings.” “I want to take a month off and know the team has it covered.” It will use what you tell it to make a first draft you can try.
 
 **[See how a florist could sell flowers through cafés](workflows/possibilities.md)** · [How the brain checks facts and asks before sending](HYGIENE.md)
