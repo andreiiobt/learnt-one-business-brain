@@ -6,6 +6,8 @@ Open the extracted folder in [Claude Code](guides/claude.md) or [Codex](guides/c
 
 Answer in your own words. A job title is optional. You might wear several hats, work across teams, or describe yourself by what you’re responsible for. The assistant picks up on your answer and asks one follow-up at a time.
 
+Once it understands your role and who you serve, it will ask what you’d love to make possible. Share an ambition whenever it comes to mind. You can say **“I want more sales. Do we need a new website?”** or **“Surprise me. Show me something we could try this week.”** [See an idea become a first draft](workflows/possibilities.md).
+
 When it understands where you fit, it reads back a short [profile](business/brief.md). Correct anything it missed. You can finish there, or ask for help with a piece of work when you’re ready. If you leave partway through, reopen the folder and say **“Where were we?”**
 
 Share only details you’re comfortable using in your AI account. [What the brain checks](HYGIENE.md)

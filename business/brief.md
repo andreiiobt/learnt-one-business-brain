@@ -20,6 +20,8 @@ Decisions I own and where someone else signs off:
 
 ## What matters to me
 
+What I’d love to make possible:
+
 Current priorities:
 
 How I prefer to be briefed: see [voice preferences](voice.md).

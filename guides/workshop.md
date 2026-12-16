@@ -1,10 +1,13 @@
-# Leave with a profile you recognise
+# Leave with something you can try
 
-Open the kit in either assistant and say **“Start my brain.”** You can complete this exercise without a customer document or an app connection.
+Open your private copy and say **“Start my brain.”** You can try this without connecting an app or sharing a customer document.
 
-1. Introduce yourself. Describe the position or positions you hold. Let the assistant follow up on your answer.
-2. Explain what your business does, what sits with you and where your role overlaps with someone else’s. Describe the kind of update you like to receive.
-3. Listen to the readback. Correct one detail that another person could easily misunderstand about your role. Open your profile and inspect the change.
-4. Open a fresh chat and ask **“How do I fit into the business, and which decisions are mine?”** Check its answer against what you actually said.
+1. **Introduce yourself.** Describe the positions you hold, who you serve and something people often come to you for. Let the brain follow up in its own words.
+2. **Think bigger.** Finish this sentence in your own words. “If this year went brilliantly, we’d be known for…” Or just say “I want more business.”
+3. **Look at what it makes.** You should be able to read the invitation, try the choices or see the offer a customer would see. [See a worked conversation](../workflows/possibilities.md).
+4. **Give it a constraint.** Try “Make this twice as ambitious with the team we have” or “Show me the version I could test tomorrow without spending anything.” Choose the version you’d actually try.
+5. **Check your work.** Say “Save that draft and the test. Show me where they live.” Open the [work index](../records/index.md) and follow the link. In a new chat ask “What did we decide to test, and what’s still a guess?”
 
-If the participant wants to apply the profile, let them choose the next [workflow](../WORKFLOWS.md). For an afternoon build, use the [Lovable guide](lovable.md). Before working with customer information, run the [hygiene exercise](../HYGIENE.md#try-a-source-check).
+If you want to finish your profile first, say **“Let’s finish my introduction.”** Correct the readback. Check that the brain knows which decisions are yours. You can pause and resume with **“Where were we?”**
+
+For an afternoon build, use the [Lovable guide](lovable.md). Before working with customer information, run the [hygiene exercise](../HYGIENE.md#try-a-source-check).

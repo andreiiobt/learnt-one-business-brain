@@ -2,11 +2,12 @@
 
 Choose the row that sounds like today. Open its card, copy **Say this to start**, and add your own message, notes or project name. The assistant follows the skills in order and shows the result. You can also say **“Help me choose a workflow”**. It will ask one question if your goal is unclear.
 
-**First time?** [Introduce yourself and your role](START.md). You can choose a work project after your profile is confirmed.
+**First time?** [Introduce yourself and your role](START.md). You can share an ambition at any point, even halfway through setup.
 
 | When this happens | Start this workflow | What you leave with |
 |---|---|---|
 | You are introducing yourself or changing positions | [Build your personal business profile](workflows/first-task.md) | Your role, responsibilities and preferences in your own words |
+| You want more sales, a fresh idea or a decision on a new site | [Show me what’s possible](workflows/possibilities.md) | A recommendation, a first draft and a way to test it |
 | A message has arrived and needs a first response | [Handle a new enquiry](workflows/new-enquiry.md) | One local CRM entry, a draft reply and a next action |
 | A quote has already gone out and the customer is due a reply | [Follow up a quote](workflows/quote-follow-up.md) | A checked commitment, unsent follow-up and CRM action |
 | You have just finished a call and need people to act | [Turn a meeting into follow-up](workflows/meeting.md) | A customer recap, internal action list and proposed CRM update |
