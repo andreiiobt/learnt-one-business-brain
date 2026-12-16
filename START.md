@@ -1,5 +1,7 @@
 # Start with one piece of work
 
+**Before you paste:** use a short excerpt you are allowed to use in your AI account. Remove passwords, private access links and unnecessary personal information. You can practise with the supplied business first. [What the brain checks](HYGIENE.md)
+
 Open the extracted folder in [Claude Code](guides/claude.md) or [Codex](guides/codex.md). Say **“Start my brain.”** If you have already started, it picks up from the last saved question. You can go straight to any of these jobs.
 
 | What you have in front of you | Say this | First visible result |

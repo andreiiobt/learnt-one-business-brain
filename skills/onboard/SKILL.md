@@ -13,7 +13,7 @@ Work through the following naturally, skipping information already supplied. Ask
 
 1. Find the recurring job, what landed on their desk, the output and its reader.
 2. Find who they serve and what the customer calls the offer. Reflect this in the five-line brief.
-3. Ask for a couple of anonymised lines they would really send. If they have none, show two tiny drafts for the same situation and ask which feels closer.
+3. Ask for a couple of anonymised lines they would really send. Before they paste, give a short cue to omit private links and unnecessary details. If they already supplied sensitive material, keep it out of every saved file, including the checkpoint; use a redacted summary. If they have none, show two tiny drafts for the same situation and ask which feels closer.
 4. Write a usable first draft now. Ask what they would change. Save original → edit → approved wording and its scope. Ask how they prefer *you* to talk to *them* separately. A short internal briefing and a warm email can both be correct.
 5. Find one source the owner trusts and one promise they reserve for themselves. If the source is unavailable, register it as selected and distinguish owner-supplied evidence from live verification.
 6. Link one real piece of work to its source and next action. Read back the few facts that matter, invite a correction, complete the original task and link the result.

@@ -1,5 +1,7 @@
 # Learnt.one Business Brain
 
+The brain guides you one question at a time. It checks evidence before making a promise and shows you the final draft and recipient before a send. [See the hygiene checks and try the Friday exercise](HYGIENE.md).
+
 What work would you happily hand off tomorrow? Bring one example. In about 15 minutes you’ll teach your assistant who you help, how you write and where to look before making a promise.
 
 **[Start here](START.md)** · **[Open in Claude Code](guides/claude.md)** · **[Open in Codex](guides/codex.md)**
