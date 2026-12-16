@@ -9,9 +9,13 @@ Read [operating instructions](../../OPERATING.md) and [hygiene](../../HYGIENE.md
 
 When the participant wants to extend their site with a [funnel](../funnel/SKILL.md) or [app](../app-builder/SKILL.md), carry the approved site record into that build. Skip a second website import.
 
+## First rendition
+
+For a first website draft, read the [reviewed brief](../../guides/first-website.md) linked to the current project. Carry its approved words, design direction and next click forward. This narrower scope takes precedence over full import and launch defaults below. Keep the original live, build one responsive opening and a working or clearly simulated next step. Leave production and domain changes alone. For a setup or readiness question only, prepare the brief and stop.
+
 ## Start with their business
 
-When neither a project nor the current address is known, ask only **“What’s your current website address? I’ll use it to pick up your copy and see how customers reach you.”** If they have no site, start with their [profile](../../business/brief.md) and brand materials. Skip questions already answered. If they paste a URL during this conversation, continue automatically.
+When neither a project nor the current address is known, ask only **“What’s your current website address? I’ll use it to pick up your copy and see how customers reach you.”** If they have no site, start with their [profile](../../business/brief.md) and brand materials. Skip questions already answered. During an authorised build, continue from the supplied URL. During setup use it only for inspection.
 
 Once you have the URL or source material, open the [technical runbook](../../guides/website-operator.md) and [design library](../../guides/framer-library.md) before implementing. Check the Lovable workspace and existing projects alongside your content review. For an existing public site, use the native website import procedure. For an existing Lovable project, continue from its current revision. Keep the old site live while preparing the replacement.
 

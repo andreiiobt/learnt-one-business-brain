@@ -1,5 +1,7 @@
 # Working in this Business Brain
 
+For “Help me choose a brain” or download and setup questions use [brain setup](guides/brain-setup.md). For “Am I ready for my first website draft?”, “Make my first website draft”, or website setup answers, follow [first website](guides/first-website.md). Within an active workshop keep its day record updated. Readiness is a review and the first draft is preview only.
+
 For “Start my workshop”, “Resume my workshop”, “Join activity”, “Show my progress” or “Review my workshop goal”, run [workshop](skills/workshop/SKILL.md). During a workshop keep this skill in charge of activity prompts, progress, “Next activity”, “I’m stuck” and “Where were we?”. Check the active project in the [index](records/index.md) on return. Invoke the website or app skill for the current step only. Honour unrelated direct requests without losing the checkpoint.
 
 Apply [the hygiene checks](HYGIENE.md) before collecting input, recording durable facts or taking an external action. They apply to every workflow, shortcut and resumed session. For “Check my brain hygiene”, run the review in that guide on the named project or the current active work. Keep an unresolved claim open and continue with the supported work.

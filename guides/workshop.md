@@ -1,30 +1,30 @@
 # Your Learnt.one workshop
 
-**10 am to 3 pm, Sydney time.** Bring your laptop, a website address if you have one, and a piece of work you can safely describe. Extract your own private Business Brain ZIP. Open the folder containing README.md in [Codex](codex.md) or [Claude Code](claude.md). Sign in to Lovable privately when needed. You can practise with fictional details throughout.
+**10 am to 3 pm, Sydney time.** Bring your laptop, a website address if you have one, and a piece of work you can safely describe. [Download your brain and choose an assistant](brain-setup.md). If you already have the workshop kit, use My Business Brain inside it. Sign in to Lovable privately when needed. You can practise with fictional details throughout.
 
 Say **“Start my workshop.”** The brain guides one step at a time and keeps your place. Use **“Show my progress”**, **“I’m stuck”**, **“Next activity”** or **“Resume my workshop”** in the same folder. If the room moves on, say **“Join activity 08”**. You can come back to unfinished checks later.
 
 ## Tasks · Get your brain up to speed
 
-### 01 · 10:00–10:10 · Meet your brain
+### 01 · 10:00–10:15 · Choose and open your brain
 
-**Try** Find the folder with README.md. Introduce yourself as you would to someone sitting next to you. Tell the brain which hats you wear.
+**Try** Download the workshop kit and extract it once. Open Start here.html. Choose Codex or Claude Code, then open My Business Brain in that assistant. Already have a brain? Open your existing folder.
 
 **Say** Start my workshop.
 
-**Check** Open the saved checkpoint. Can you find one true detail about your role?
+**Check** Answer the first question about your role. Ask to see where it was saved. Find your words in business/brief.md.
 
-**Host** Pair up. Show the extracted folder on screen. Ask who makes decisions and who delivers the work. Check access early. Anyone waiting can use a fictional studio and take notes.
+**Host** Pair up. Demonstrate the download and folder choice. Let people use the assistant they already have. Check that the folder contains README.md, business and skills. Use the worksheet if access is delayed.
 
-### 02 · 10:10–10:25 · Teach it how you work
+### 02 · 10:15–10:25 · Fill in your profile
 
-**Try** Describe your best customer, a typical week and a decision that belongs to someone else. Ask for a five-line introduction. Correct one detail or confirm it fits.
+**Try** Talk through your positions, the business, customers, what you offer and decisions you own. Answer one question at a time. Correct the brain’s summary.
 
-**Say** Reflect back who I help, what I own and where I need another person’s approval. What have you assumed?
+**Say** Help me fill in my profile. Ask only what’s missing, then read it back in five lines.
 
-**Check** The profile separates your role, customer, work, decision limits and preferred style. Unknowns stay open.
+**Check** Your role, customers, offer and decision limits are accurate. You know how to correct or skip a question.
 
-**Host** Model a studio coordinator who can draft a workshop offer but cannot set its price. Partners listen for one assumption and ask what would confirm it.
+**Host** Model a studio coordinator who can draft an offer but cannot set its price. Ask partners to spot one assumption. Let the brain write the files.
 
 ### 03 · 10:25–10:40 · Make it sound like you
 
@@ -52,25 +52,25 @@ Save the goal. On return, bring up your public website, approved material or bus
 
 ## Actions · Refresh the website
 
-### 05 · 11:10–11:20 · Try your site as a customer
+### 05 · 11:10–11:20 · Review your website brief
 
-**Try** Let a partner look at the first screen for five seconds. Hide it. Ask who it helps and what to click. Give the brain your URL or approved copy.
+**Try** Share your URL or say “No website yet”. Tell the brain what to keep, who the page is for and what a visitor should do. Review its proposed headline, button and next screen.
 
-**Say** Look at my site through the eyes of the customer we chose. What could stop them taking the next step? Show one change tied to my goal.
+**Say** Am I ready for my first website draft? Use my saved answers. Show me the brief and ask about any important gaps one at a time.
 
-**Check** Save the original headline, main action, destination and one observed obstacle. If you have no site, agree a first-screen brief.
+**Check** You recognise the offer, audience, tone, design direction and next click. Confirm or correct the wording. Find the saved brief in the project index.
 
-**Host** Use a studio with a generic “Contact” link. Ask where a team organiser should start. Separate what the partner saw from your explanation.
+**Host** Have a partner guess the next click in five seconds. Show the no-site option. A missing logo can wait. Get everyone to review their brief before opening Lovable.
 
-### 06 · 11:20–11:45 · Refresh one screen
+### 06 · 11:20–11:45 · Make your first website draft
 
-**Try** Review the proposed headline and one customer action. Allow the agreed preview access and budget. Let the brain pick the design, build and compare it. Keep the existing site live.
+**Try** Use the brief you just reviewed. Approve the intended preview and budget. Let the brain choose a design, build the opening screen and test the next click. Keep the existing site live.
 
-**Say** Refresh only the first screen and the next click. Keep our identity. Choose the design, build a private preview, compare it and fix what you can within my approval.
+**Say** Make my first website draft. Use our reviewed brief. Show me desktop and phone previews and check the next click. Keep it private.
 
-**Check** You can show the original beside a revised phone and desktop view, or point to the exact draft still waiting on access.
+**Check** You can show a first version on desktop and phone, or identify the exact draft still waiting on access.
 
-**Host** Demonstrate a real design decision. Replace “Contact” with “Plan a team session” and preserve the studio colours. At 11:35 freeze the scope. Use a local preview if access is slow.
+**Host** Demonstrate “Plan a team session” opening a group-size question. At 11:35 freeze the scope. Use a local preview if access is slow.
 
 ### 07 · 11:45–12:00 · Test the next click
 

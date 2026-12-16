@@ -12,7 +12,9 @@ Use the [14 timed activities](workshop.md) as your running order. Keep one expla
 
 “Imagine it’s three o’clock. You’re showing someone a change your customers can see and an app that does one useful job. What would make that worth your day? Let’s teach your brain who you are first.”
 
-Open the extracted brain and say **“Start my workshop.”** At transitions, use **“Next activity”** or the numbered prompt. Ask people to show a hand for working, rehearsing or waiting for help. Count totals without collecting private files. A person who finishes early tests with a partner or another case before adding features.
+Project Start here.html. Show the download and extract it once. Demonstrate the difference between the workshop folder and **My Business Brain** inside it. Have each person choose the assistant they can already use. Show both folder pickers. Check the selected folder contains README.md, business and skills. Anyone using the standalone brain can open its extracted root. Anyone returning should keep their existing filled folder.
+
+Open that folder in the assistant and say **“Start my workshop.”** Let the participant answer in chat or paste their optional worksheet answers once. Pause for everyone to find their saved role in business/brief.md. After the goal exercise, have them check the site brief and correct the proposed headline, action or brand direction before a build. At transitions, use **“Next activity”** or the numbered prompt. Ask people to show a hand for working, rehearsing or waiting for help. Count totals without collecting private files. A person who finishes early tests with a partner or another case before adding features.
 
 ## Run one example all day
 
@@ -27,8 +29,10 @@ Use a fictional pottery studio. The coordinator answers enquiries and books week
 
 | By | Look for | If someone is behind |
 |---|---|---|
+| 10:15 | Assistant opens the correct folder and saves one answer | Pair up for setup or use the private worksheet |
 | 10:25 | A role and a decision boundary | Save confirmed details and leave gaps open |
 | 11:00 | One goal with a measure | Pick one observable change and a way to count it |
+| 11:20 | A reviewed first website brief | Agree a simple first screen from the profile without waiting for a logo or domain |
 | 12:00 | A revised first screen and the next click | Keep a local preview or side-by-side draft and record the gap |
 | 13:15 | One user, one action and three predictions | Start from the studio example in a separate fictional project |
 | 13:45 | An action someone can try | Switch to a clearly labelled local rehearsal if needed |
