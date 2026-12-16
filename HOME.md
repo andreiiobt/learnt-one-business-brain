@@ -4,6 +4,7 @@
 
 | What do I need? | Open |
 |---|---|
+| Can Lovable run this with my other apps? | [Connect my Lovable project](workflows/lovable.md) |
 | Can you build and launch our website? | [Website studio](workflows/website-studio.md) |
 | What could we do that we haven’t thought of yet? | [Show me what’s possible](workflows/possibilities.md) |
 | What should I use for this job? | [Choose a workflow](WORKFLOWS.md) or [use one skill](SKILLS.md) |

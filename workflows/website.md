@@ -6,7 +6,7 @@ For a managed Next.js build from an existing website or Framer design, open the 
 
 **Bring** approved offer, audience, brand assets and primary action.
 
-**Leave with** a sitemap, actual copy and a tested first Lovable screen.
+**Leave with** a sitemap, approved copy and a tested path from the first click to the business destination.
 
 ## Say this to start
 
@@ -18,7 +18,7 @@ Substitute your own customer, project or source.
 
 1. **[website](../skills/website/SKILL.md)** — Map the visitor’s needs to pages. Choose the one page to build first and the destination of its main action.
 2. **[page copy](../skills/page-copy/SKILL.md)** — Write the page using approved language, supported claims and a clear CTA. Resolve the proof needed for any new claim.
-3. **[lovable project](../skills/lovable-project/SKILL.md)** — Transfer the approved brief into Project instructions, build one screen and record what happens on the first click.
+3. **[lovable project](../skills/lovable-project/SKILL.md)** — Transfer the approved brief into Project instructions, reuse the existing design and [connect the complete customer journey](lovable.md).
 
 **Where it goes.** Keep the sitemap, page copy, build prompt, preview link and test result linked to the site project.
 

@@ -1,32 +1,27 @@
-# Build something your business can test
+# Use Lovable with your business brain
 
-Start with one job the owner wants someone to finish. Keep customer records in the private brain. Copy only the public or fictional material needed by the project.
+Open your private brain in Codex or Claude Code and say **“Connect my Lovable project.”** Give it a project name or editor link. If you’re starting fresh, try **“Build a Lovable app that lets my customers choose a service, book a time and get confirmation.”**
 
-To look up current project instructions from the assistant, run [the live documentation lookup](first-connection.md).
+The brain handles [technical setup](lovable-access.md) where your tools allow it. Sign in directly with Lovable when asked. Its project connector can act across your accessible workspaces, so check the account and project. Review any proposed credit use, live data changes and release. Your local shortcut is `$learnt-lovable-project` in Codex or `/learnt-lovable-project` in Claude Code.
 
-## Start a new project
+## Get more from your credits
 
-1. Ask the brain to write a three-sentence brief naming the user, their action and what success looks like. Select one screen and one example input. Open a project in your own Lovable account.
-2. In **Project instructions** paste the audience, approved offer wording, visual choices, primary action and the business rules that should persist across edits. Keep a copy linked from the project record. Use this prompt in Plan mode:
+- **Before building** — “Read my current project. Where is a customer most likely to get stuck? Show me the evidence and the smallest change worth testing. Use read tools only.”
+- **Use my brand** — “Carry the approved words, typography, imagery and spacing from my website through booking and confirmation. Show me what changes on mobile.”
+- **Connect my tools** — “Trace one enquiry into our CRM, assign it to the right person and prepare an unsent reply. Show me the same test ID at each step.”
+- **Fix a problem** — “Reproduce the failure. Check the last change and connector logs. Fix the broken step and repeat the same test within my approved budget.”
+- **After launch** — “Compare qualified enquiries with last week. Show me what reached the CRM, what went missing and the next change worth testing.”
 
-   > A shop owner wants a fit-out quote. Plan one enquiry screen with a business name, reply email and project description. On success, show what happens next. Explain where submissions go and how I can test a retry. Start with fictional data.
+## Use the skill inside Lovable
 
-3. Review the plan, ask for the smallest working screen and inspect the preview. For an internal tracker, ask for Draft, Check and Approve boxes; the ready state appears at three and clears when a box reopens.
-4. Save a work record with the preview link, version/date, test input, expected result, observed result and open issues. For a connected form, inspect the destination record as well as the confirmation screen.
+The brain can guide the project from your local assistant. For the same workflow in Lovable itself, ask the brain to install the reusable **learnt-business-flow** skill in the selected workspace. It should check for an existing copy and show the scope before making a workspace-wide change. A workspace admin or owner can also import it directly.
 
-## Improve an existing project
+1. Open [Workspace settings → Skills](https://lovable.dev/settings/skills). Choose **Add → Import from GitHub** and paste the following address.
 
-Open the owner's current project. Ask one person to do the target task without coaching. Record their first hesitation and the present behaviour. For example, if tapping twice creates two leads, save both test IDs and the observed count. Ask for **one change** in Plan mode, then rerun the same test on the revised preview. Check desktop and phone widths for a public enquiry form.
+   `https://github.com/andreiiobt/learnt-one-business-brain/tree/main/lovable/learnt-business-flow`
 
-| Trial | Expected evidence |
-|---|---|
-| One complete fictional enquiry | One destination row and a confirmation with the next step. |
-| Same submission ID retried | The original row remains identifiable and the count stays at one. |
-| Missing required field | A helpful prompt and zero new rows. |
-| Different enquiry with a new ID | An additional row linked to the correct project. |
+2. Alternatively choose **Add → Upload ZIP** with the [standalone Lovable skill](https://github.com/andreiiobt/learnt-one-business-brain/releases/latest/download/Learnt.one-Lovable-Skill.zip). Keep your personal brain folder private. Check the skill name and instructions after import.
+3. In the project chat select the skill by typing **/learnt-business-flow** and add your goal. An example is “Review the booking experience and show me which step still depends on a person.” A message inside Lovable can use credits.
+4. Ask the brain to bring back the result using the project connection, or share the short handover in your private brain. The imported skill has no direct access to your local files.
 
-**Measure the business result.** For an enquiry page, record visits, starts and completed enquiries from the same period and source. For an internal tool, compare task completion time or errors on the same input. Record sample size, change and observation. With little traffic, log a usability observation and leave the conversion conclusion open.
-
-**Release.** Check who should access the site, link/form destinations, mobile usability, metadata and the approved business copy. Review with the owner before publishing, then repeat the main task on the published URL. Connect GitHub from the Lovable project to make a separate backup of its code. Keep private brain files in their own repository. Capture the release link, version, owner and a known good version to return to.
-
-[Project instructions](https://docs.lovable.dev/features/knowledge) · [Plan mode](https://docs.lovable.dev/features/plan-mode) · [GitHub sync](https://docs.lovable.dev/integrations/github) · [Publishing](https://docs.lovable.dev/features/publish)
+[Read the portable skill](../lovable/learnt-business-flow/SKILL.md) · [Lovable’s skills guide](https://docs.lovable.dev/features/skills) · [Connect your business systems](lovable-connections.md) · [Run a project](../workflows/lovable.md)

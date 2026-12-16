@@ -28,11 +28,11 @@ Pick one job and one known test item. Your own folder can hold the draft or next
 
 **Bring** a project goal, approved public offer and one customer action.
 
-> Look up Lovable’s current project instructions guidance, then prepare the instructions I should paste into my enquiry-page project. Use only my approved business information.
+> Look up Lovable’s current project instructions guidance, then prepare the instructions for my enquiry-page project. Use only my approved business information.
 
 1. Run the [public search](first-connection.md). Keep the official source link.
 2. Read the owner’s approved brief. Draft the project audience, offer wording, one screen, primary action and one acceptance test. A missing approval stays open.
-3. Paste the approved instructions into the owner’s chosen project. Run the preview and inspect the target action; record what actually happened.
+3. Use the [Lovable project connection](lovable-access.md) to merge the approved instructions into the chosen project. Run the preview, inspect the target action and record what actually happened.
 4. **Pass:** The draft cites the guidance and the approved brief. The preview outcome is a separate entry with the date, test input and observation when someone runs it.
 
 **Keep a connection receipt.** For each job, update the [source register](../sources/register.md) with account, scope, action used, original item ID or link, result, date and any untested downstream step. Never copy access tokens into the receipt.

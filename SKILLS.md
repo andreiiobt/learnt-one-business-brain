@@ -23,7 +23,7 @@ If you want help from start to finish, [choose a workflow](WORKFLOWS.md). For on
 | [Write the actual page](skills/page-copy/SKILL.md) | You know what the page must achieve | Page purpose, voice and approved claims | Ready-to-review copy and button text | [Write and build a business website](workflows/website.md) |
 | [Map the enquiry journey](skills/funnel/SKILL.md) | A click needs to become a managed lead | Entry point, form and destination | Field map, confirmation and test cases | [Connect a form to the pipeline](workflows/funnel.md) |
 | [Diagnose drop-off](skills/conversion-review/SKILL.md) | An existing page underperforms | Journey and observations or counts | One prioritised improvement and baseline | [Improve an existing Lovable project](workflows/optimise.md) |
-| [Build or revise in Lovable](skills/lovable-project/SKILL.md) | You have a first screen or change to test | Project brief or current preview | Build prompt and observed test record | [Improve an existing Lovable project](workflows/optimise.md) |
+| [Run Lovable](skills/lovable-project/SKILL.md) | Build, connect, review costs or improve an app | Project name, URL or goal | A working journey and test evidence | [Connect my Lovable project](workflows/lovable.md) |
 | [Choose and connect an app](skills/connect-tools/SKILL.md) | A task needs selected external data | App, account and known test item | Verified lookup or manual fallback | [Connect and index an app](workflows/connect.md) |
 | [Prepare a handover](skills/project-handover/SKILL.md) | Someone else needs to run a job | Project, recipient and next action | A separate, checked project pack | [Hand a project to someone else](workflows/handover.md) |
 

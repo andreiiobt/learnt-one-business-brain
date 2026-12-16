@@ -1,5 +1,7 @@
 # Make a first live lookup
 
+To open, change or connect a real project, say **“Connect my Lovable project.”** [Use the project connection](lovable-access.md).
+
 Find the current Lovable instructions for a business project. This exercise sends one public documentation question to Lovable’s documentation MCP server. You can complete it without a mailbox, CRM or Lovable project account. Your AI client still needs its usual sign-in and internet access.
 
 ## 1. Add the documentation server

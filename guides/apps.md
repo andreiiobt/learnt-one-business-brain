@@ -4,6 +4,8 @@ Start with a single, known item. “Connect my tools” works better when you ca
 
 **First connection without a business account:** [try a live Lovable documentation search](first-connection.md). When you have a specific business job ready, use [the connected work recipes](connected-jobs.md).
 
+**Connecting a Lovable app?** Use the [connection map](lovable-connections.md) to choose how the published app will work after the chat closes.
+
 ## Connect one app
 
 1. Choose a tool below and a fictional item in an account you control. You can also supply a short anonymised excerpt and record the lookup as manual.
