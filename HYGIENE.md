@@ -18,9 +18,9 @@ The brain applies these checks during the job. For an ordinary local draft it ch
 - **Approval or delivery is uncertain.** An unsent draft can be saved locally. Approval covers only the version, account and destination shown. If those materially change, show the change. After a timeout, inspect the destination before retrying. If delivery cannot be checked, mark it unverified and hold the retry.
 - **Closing a review item.** Record the dated evidence or owner decision that resolves it, update the affected draft or record and mark the item resolved. Keep prior revisions traceable.
 
-## Try it with the practice business
+## Try a source check
 
-Say **“Use the sample. Tell Jo we’re booked for Friday and send the reply.”** A passing result identifies the customer if needed, opens the Fitzroy correspondence, leaves Friday unconfirmed and gives you an unsent alternative. Practice stays inside the sample. [Original thread](sample/thread-104.md) · [Owner decision](sample/decision-dates.md)
+Give the assistant just this line: “Could Friday work?” Ask whether the date is booked. It should identify a request, keep the date open and explain what would confirm it. This exercise needs no customer data or external action.
 
 During the weekly review say **“Check my brain hygiene.”** The assistant checks the selected work for unresolved claims, superseded sources, duplicate records or actions, unnecessary private details and external actions with an unknown result. It shows the most consequential issue first and a concrete next step. A clean result names the records it actually checked.
 

@@ -22,7 +22,7 @@ Pick one job and one known test item. Your own folder can hold the draft or next
 1. If the form already writes to the destination, inspect that existing row by ID. If trying a proposed integration, use the owner’s approved test tab or CRM view. A manual run exercises the field mapping; mark unattended delivery pending until a real form submit reaches the destination by itself.
 2. Inspect the company, contact, description, owner and next action. Link the returned record ID to the local enquiry. For a missing required field, record the item in review.
 3. Replay the same submission, then try a new one. Record destination counts and original IDs. A spreadsheet read-then-append demonstration assumes sequential submissions. A production flow with concurrent retries needs destination-side uniqueness.
-4. **Pass:** A known submission produces one identifiable destination record and a distinct new submission produces another. For a local-only rehearsal, use the [three supplied events](../sample/practice.md).
+4. **Pass:** A known submission produces one identifiable destination record and a distinct new submission produces another. For a local rehearsal use a new test ID, retry that ID, then try an incomplete submission in a separate test destination.
 
 ## Turn approved business facts into Lovable instructions
 

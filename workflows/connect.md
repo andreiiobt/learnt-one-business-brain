@@ -10,7 +10,7 @@
 
 > Connect my chosen app and find one known item. Show me the source and the project it belongs to.
 
-For a first public lookup, use [the Lovable docs connection](../guides/first-connection.md). For inbox, form and web projects, use [the connected work recipes](../guides/connected-jobs.md). Substitute your own customer, project or source. You can also ask the assistant to walk through this with the fictional studio.
+For a first public lookup, use [the Lovable docs connection](../guides/first-connection.md). For inbox, form and web projects, use [the connected work recipes](../guides/connected-jobs.md). Substitute your own customer, project or source.
 
 ## From input to finished work
 

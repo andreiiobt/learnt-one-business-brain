@@ -10,7 +10,7 @@
 
 > Help me build the enquiry page for my business in Lovable. Start with what the visitor needs to do.
 
-Substitute your own customer, project or source. You can also ask the assistant to walk through this with the fictional studio.
+Substitute your own customer, project or source.
 
 ## From input to finished work
 

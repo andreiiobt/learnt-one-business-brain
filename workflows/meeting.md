@@ -10,7 +10,7 @@
 
 > Turn these notes into a customer recap and actions. Show me what still needs confirmation.
 
-Substitute your own customer, project or source. You can also ask the assistant to walk through this with the fictional studio.
+Substitute your own customer, project or source.
 
 ## From input to finished work
 

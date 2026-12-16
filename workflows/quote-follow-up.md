@@ -10,7 +10,7 @@
 
 > Pick up the quote for [customer and project]. What do I owe them, and what should I send?
 
-**To practise:** “Use only the fictional Wattle Fitouts sample. Pick up the Fitzroy quote for Jo. What do I owe her, and what should I send?”
+Use a quote and customer you choose. An anonymised excerpt is enough to practise.
 
 ## From input to finished work
 

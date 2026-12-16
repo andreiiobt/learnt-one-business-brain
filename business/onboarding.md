@@ -1,10 +1,13 @@
 # Where we left off
 
-Status: new  
-Last completed stage: none  
-Next question: What’s a piece of work you did this week that you’d happily hand off tomorrow?  
-First task and intended reader: open  
-Agreed records and drafts: none yet  
-Skipped topics to revisit: none yet
+Status: new
 
-After each answer, update this checkpoint with the agreed facts, links and one next question. When the owner returns, give a one-sentence recap and pick up from here.
+Next question: Tell me a little about yourself. What’s your role in the business?
+
+Last thing you told me: open
+
+Topics you chose to skip: none
+
+Profile readback and corrections: awaiting conversation
+
+After each answer, save the relevant details in [the brief](brief.md) and [voice preferences](voice.md). Record one natural follow-up here so either assistant can resume. Status moves from new to in progress, then to confirmed after the participant accepts their readback.

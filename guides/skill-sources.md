@@ -1,6 +1,6 @@
 # What comes with the workshop
 
-The Learnt.one skills are written for a participant-owned business brain. Each one takes a recognisable input, produces something the owner can inspect and works as part of a named workflow. The local CRM, drafting, indexing and handover exercises can all run with the fictional material provided.
+The Learnt.one skills are written for a participant-owned business brain. Each one takes a recognisable input, produces something the owner can inspect and works as part of a named workflow. The local CRM, drafting, indexing and handover exercises can all run with an anonymised input supplied by the participant.
 
 Four specialist skills adapt methods from Corey Haines’s MIT-licensed Marketing Skills collection. They are packaged locally with Learnt.one examples, file destinations and checks. References below identify the exact source revision.
 

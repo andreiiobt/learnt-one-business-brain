@@ -10,7 +10,7 @@
 
 > Map the journey from my enquiry form to the CRM. Show me how to prove it works.
 
-Substitute your own customer, project or source. You can also ask the assistant to walk through this with the fictional studio.
+Substitute your own customer, project or source.
 
 ## From input to finished work
 

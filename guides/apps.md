@@ -6,7 +6,7 @@ Start with a single, known item. “Connect my tools” works better when you ca
 
 ## Connect one app
 
-1. Choose a tool below and a fictional item in an account you control. For the workshop, a local copy of the [sample thread](../sample/thread-104.md) works without connecting anything.
+1. Choose a tool below and a fictional item in an account you control. You can also supply a short anonymised excerpt and record the lookup as manual.
 2. To add Composio Connect in **Claude Code**, open a terminal in the project and run `claude mcp add --transport http --scope local composio https://connect.composio.dev/mcp`. Start Claude, use `/mcp` to select the server and complete its sign-in if requested.
 3. In **Codex CLI**, run `codex mcp add composio --url https://connect.composio.dev/mcp` followed by `codex mcp login composio` if prompted for OAuth. Reopen the client and check `codex mcp list`. You can also add the HTTP endpoint through the client's MCP settings where available. A server connection and authorising a particular business app are two separate steps.
 4. Say “Discover the tool for this test. Show me the app, action and intended account.” Use the authorisation link from the connected service. Review the account and scopes shown by the provider. Inspect the current tool schema before executing. A toolkit may require provider-admin consent or a paid plan.

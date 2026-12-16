@@ -10,7 +10,7 @@
 
 > Help me brief a designer. Start with our offer, then give me three logo directions I can judge.
 
-Substitute your own customer, project or source. You can also ask the assistant to walk through this with the fictional studio.
+Substitute your own customer, project or source.
 
 ## From input to finished work
 

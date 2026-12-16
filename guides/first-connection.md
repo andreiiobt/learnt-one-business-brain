@@ -30,7 +30,7 @@ The workshop lookup on 15 December 2026 used `search_lovable_documentation` and 
 
 ## 3. Put the result to work
 
-Say **“Use that source to draft three project instructions for my enquiry page. Save the source and draft in my brain.”** Use only the business brief you approved. Keep the local draft ready to paste into your own project. If you are practising, ask for Wattle Fitouts and save only inside your practice run.
+Say **“Use that source to draft three project instructions for my enquiry page. Save the source and draft in my brain.”** Use only the business brief you approved. Keep the local draft ready to paste into your own project.
 
 | What happened | What to record |
 |---|---|

@@ -10,7 +10,7 @@
 
 > Prepare a handover for [project] for [recipient]. Give the next owner what they need on their first day.
 
-Substitute your own customer, project or source. You can also ask the assistant to walk through this with the fictional studio.
+Substitute your own customer, project or source.
 
 ## From input to finished work
 

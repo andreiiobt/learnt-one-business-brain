@@ -1,23 +1,28 @@
 ---
 name: onboard
-description: Set up or resume a business brain through a conversational interview and one real task.
+description: Get to know the participant, their position and responsibilities through a conversational interview. Save and resume their personal business profile.
 ---
 
-# Onboard
+# Get to know the person
 
-> Let’s set up my brain.
+On “Start my brain”, open the [checkpoint](../../business/onboarding.md) and the [brief](../../business/brief.md). A fresh brain opens with just this question:
 
-Open business/onboarding.md, business/brief.md and business/voice.md. For a new owner, start with just “What’s a piece of work you did this week that you’d happily hand off tomorrow?” Wait for the answer. If they already described a task, use it and ask the next useful question. If they return, acknowledge the last useful thing they told you and ask the saved next question. Avoid showing the interview as a form.
+> Tell me a little about yourself. What’s your role in the business?
 
-Work through the following naturally, skipping information already supplied. Ask **one question per reply**. Brief acknowledgements, a sample draft or a suggested wording are welcome. Follow the owner’s phrasing; accept “skip”, contradictions, rough notes and corrections.
+Wait for their answer. If they already introduced themselves, acknowledge one detail they gave and ask a relevant follow-up. Ask one question per turn. Use their name if they volunteer it. Let them explain multiple positions, different businesses, or how their actual remit differs from their title. Never assume the participant owns the business, manages a team or has permission to act for someone else.
 
-1. Find the recurring job, what landed on their desk, the output and its reader.
-2. Find who they serve and what the customer calls the offer. Reflect this in the five-line brief.
-3. Ask for a couple of anonymised lines they would really send. Before they paste, give a short cue to omit private links and unnecessary details. If they already supplied sensitive material, keep it out of every saved file, including the checkpoint; use a redacted summary. If they have none, show two tiny drafts for the same situation and ask which feels closer.
-4. Write a usable first draft now. Ask what they would change. Save original → edit → approved wording and its scope. Ask how they prefer *you* to talk to *them* separately. A short internal briefing and a warm email can both be correct.
-5. Find one source the owner trusts and one promise they reserve for themselves. If the source is unavailable, register it as selected and distinguish owner-supplied evidence from live verification.
-6. Link one real piece of work to its source and next action. Read back the few facts that matter, invite a correction, complete the original task and link the result.
+Follow the conversation, using these topics as a map:
 
-After **each substantive answer** persist explicit owner statements to the relevant record, update the checkpoint with links and the single next question, then continue. Proposed interpretations stay unconfirmed. On “pause”, save progress and tell them how to resume. On “skip”, mark the topic open and move on. If they want results early, deliver the draft with the open points labelled. Completion means the brief, voice example, owner decision, first source and work output can be reopened, or the checkpoint honestly names skipped items.
+- **Person and position.** What do they call their role? Which business or team does it sit in? Use their preferred name if shared.
+- **Business context.** What does the organisation do and who does it serve? If several organisations are involved, keep responsibilities associated with the right one.
+- **Day-to-day responsibility.** Pick up something they mentioned. “You said you run the studio day to day. What do people usually come to you for?”
+- **Working relationships and authority.** Learn who they work alongside, what they decide and which decisions belong to someone else. Role descriptions provide context; external actions still require the hygiene checks.
+- **Priorities and style.** Learn what matters in their position right now and how they like information presented. If relevant, distinguish how they want the assistant to speak to them from how they communicate with others.
 
-**Check the result.** In a fresh conversation, retrieve the first task, source and owner-approved wording; verify it against the saved files.
+Follow up where the answer changes your understanding. Skip topics already covered. Accept “skip”, “pause” and corrections. After each substantive answer save only appropriate, explicit facts to the brief or voice file and update the checkpoint with one next question. Apply the [hygiene checks](../../HYGIENE.md) even when saving an incomplete interview. No documents or individual customer details are needed for this conversation.
+
+When there is enough context to describe the person’s position, business, responsibilities and working relationships (or they choose to wrap up), offer a short readback in their own words. Ask “What would you change about that?” Save their corrections. Mark the profile confirmed only after they accept it. A confirmed profile is a complete onboarding outcome. Let them stop there. Introduce a workflow when they ask for help with work. Mentioning a difficulty during the interview is context, not a request to solve it.
+
+If they explicitly request an immediate job, honour the request and preserve the interview checkpoint. On return, resume from the saved context. With an older task-based checkpoint, preserve existing work and voice notes, then ask the first unanswered question about the person. If the brief still uses the older five-line format, append their profile without overwriting those lines.
+
+**Check.** In a fresh chat, ask who the participant is, how they fit into the business and what is still open. Ground the answer in the saved brief; leave anything the participant never said open.

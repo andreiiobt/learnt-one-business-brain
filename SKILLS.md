@@ -4,10 +4,10 @@ If you want help from start to finish, [choose a workflow](WORKFLOWS.md). For on
 
 | Skill | When to use it | Bring | What you get | See it in a workflow |
 |---|---|---|---|---|
-| [Start my brain](skills/start/SKILL.md) | You want a first result or to resume work | A task, or ask for the demo | A real first action or a worked example | [Start here](START.md) |
-| [Set up or resume my brain](skills/onboard/SKILL.md) | First use, or halfway through the interview | A job you did this week | A saved brief, voice sample and checkpoint | [Teach the brain one job](workflows/first-task.md) |
-| [Teach my preferences](skills/voice-and-memory/SKILL.md) | You correct wording or make a lasting decision | Your edit and where it applies | A scoped example or decision | [Teach the brain one job](workflows/first-task.md) |
-| [Make a job repeatable](skills/weekly-task/SKILL.md) | You do the same job regularly | One input and an example of success | A reusable brief tested on a second input | [Teach the brain one job](workflows/first-task.md) |
+| [Start my brain](skills/start/SKILL.md) | You want a first result or to resume work | Your own introduction | A conversation about your role or a resumed project | [Start here](START.md) |
+| [Set up or resume my brain](skills/onboard/SKILL.md) | First use, or halfway through the interview | Your position in the business | A personal profile and checkpoint | [Build your personal profile](workflows/first-task.md) |
+| [Teach my preferences](skills/voice-and-memory/SKILL.md) | You correct wording or make a lasting decision | Your edit and where it applies | A scoped example or decision | [Build your personal profile](workflows/first-task.md) |
+| [Make a job repeatable](skills/weekly-task/SKILL.md) | You do the same job regularly | One input and an example of success | A reusable brief tested on a second input | [Run a weekly review](workflows/weekly-review.md) |
 | [Index or refresh work](skills/index-work/SKILL.md) | A source arrives, changes or moves | File, link or original item ID | A linked source card and refresh receipt | [Connect and index an app](workflows/connect.md) |
 | [Check what was agreed](skills/find-evidence/SKILL.md) | You need an exact price, date or promise | Customer, project or question | A dated answer linked to evidence | [Follow up a quote](workflows/quote-follow-up.md) |
 | [Manage my local CRM](skills/pipeline/SKILL.md) | An enquiry arrives or follow-up is due | Source ID, company and last contact | One record with owner and next action | [Handle a new enquiry](workflows/new-enquiry.md) |

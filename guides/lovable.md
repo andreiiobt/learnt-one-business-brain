@@ -29,4 +29,4 @@ Open the owner's current project. Ask one person to do the target task without c
 
 **Release.** Check who should access the site, link/form destinations, mobile usability, metadata and the approved business copy. Review with the owner before publishing, then repeat the main task on the published URL. Connect GitHub from the Lovable project to make a separate backup of its code. Keep private brain files in their own repository. Capture the release link, version, owner and a known good version to return to.
 
-[Project instructions](https://docs.lovable.dev/features/knowledge) · [Plan mode](https://docs.lovable.dev/features/plan-mode) · [GitHub sync](https://docs.lovable.dev/integrations/github) · [Publishing](https://docs.lovable.dev/features/publish) · [Worked test](../sample/lovable.md)
+[Project instructions](https://docs.lovable.dev/features/knowledge) · [Plan mode](https://docs.lovable.dev/features/plan-mode) · [GitHub sync](https://docs.lovable.dev/integrations/github) · [Publishing](https://docs.lovable.dev/features/publish)

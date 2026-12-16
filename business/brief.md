@@ -1,11 +1,29 @@
-# My five-line brief
+# My business profile
 
-1. People I help and what they buy — open
-2. Work I repeat — open
-3. Finished output and reader — open
-4. What a good result looks like — open
-5. What to do when information is missing — open
+## About me
 
-## Offers, tools and priorities
+Preferred name, if shared:
 
-Add the owner’s words and links to approved pricing, claims, relevant tools and current priorities as they come up. Date each substantive revision.
+My position or positions:
+
+## Where I work
+
+Business or team, what we do and who we serve:
+
+## What I’m responsible for
+
+What falls to me day to day:
+
+People or teams I work with:
+
+Decisions I own and where someone else signs off:
+
+## What matters to me
+
+Current priorities:
+
+How I prefer to be briefed: see [voice preferences](voice.md).
+
+## In my own words
+
+Save the dated summary and corrections here when I confirm them. Leave unanswered topics open.

@@ -1,27 +1,22 @@
-# Teach the brain one job
+# Introduce yourself to the brain
 
-**Use this when** you’re opening the brain for the first time or starting a new recurring task.
+**Use this when** the brain is new or your position has changed.
 
-**Bring** one recent example and what you would send.
+**Bring** your own view of where you fit in the business.
 
-**Leave with** a reusable brief, voice sample and first draft.
+**Leave with** a profile you recognise and can correct.
 
 ## Say this to start
 
-> Let’s set up my brain around one job I do every week. Ask me one question at a time.
+> Start my brain.
 
-Substitute your own customer, project or source. You can also ask the assistant to walk through this with the fictional studio.
+## From introduction to saved profile
 
-## From input to finished work
+1. **[Onboard](../skills/onboard/SKILL.md)** — Start with the person and their position. Follow their answers into the business, responsibilities and working relationships.
+2. **[Voice and memory](../skills/voice-and-memory/SKILL.md)** — Capture their communication preferences as they come up. Keep their words and invite corrections to the readback.
 
-1. **[onboard](../skills/onboard/SKILL.md)** — Interview me about the real job. Save what I actually say and give me a first draft early.
-2. **[voice and memory](../skills/voice-and-memory/SKILL.md)** — Use my correction to capture one customer example and one preference for how you brief me.
-3. **[weekly task](../skills/weekly-task/SKILL.md)** — Turn the corrected job into a reusable brief. Reuse the same input to check what changed.
+**Where it goes.** The [business profile](../business/brief.md), [voice preferences](../business/voice.md) and [checkpoint](../business/onboarding.md) stay in their private copy.
 
-**Where it goes.** business/brief.md and business/voice.md hold standing context. The linked work record holds the output and the input used to test it.
+**Done when.** The participant agrees that the description sounds like them. In a fresh chat, either assistant can explain their role and leave unanswered details open.
 
-**Done when.** Open a fresh chat and ask it to reproduce the corrected line and point to the saved example.
-
-**What it looks like.** If the owner’s weekly job is chasing quotes, the handover is an unsent reply and a reusable quote-follow-up brief.
-
-[Choose another workflow](../WORKFLOWS.md)
+[Choose a workflow when ready](../WORKFLOWS.md)

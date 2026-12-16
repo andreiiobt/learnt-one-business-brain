@@ -10,7 +10,7 @@
 
 > Close out my week. Show what changed, who needs me, and one decision worth recording.
 
-Substitute your own customer, project or source. You can also ask the assistant to walk through this with the fictional studio.
+Substitute your own customer, project or source.
 
 ## From input to finished work
 
