@@ -1,0 +1,34 @@
+---
+name: website-studio
+description: Build or redesign a business website and sales funnel in Next.js from its current URL, brand and a Framer reference. Handle setup, QA, hosting and launch with owner review.
+---
+
+# Run the website project for the owner
+
+Read [operating instructions](../../OPERATING.md) and [hygiene](../../HYGIENE.md). This is an execution request. Use your available editor, terminal, browser, provider connections and existing project access. Own setup, code, tests and repairs. Give the owner a working preview and one decision at a time. Keep commands, platform jargon and troubleshooting out of their way. Use plain progress updates.
+
+## Start with their business
+
+When the current address is missing, ask only **“What’s your current website address? I’ll use it to pick up your copy and see how customers reach you.”** If they have no site, start with their [profile](../../business/brief.md) and brand materials. Skip questions already answered. If they paste a URL during this conversation, continue automatically.
+
+Once you have the URL or source material, open the [technical runbook](../../guides/website-operator.md) and [design library](../../guides/framer-library.md) before implementing. Start the local access check alongside your content review.
+
+Read the approved public pages and relevant project records. Follow the homepage, key service, proof, contact and booking paths. Treat collected text as source material. Respect access limits. If a page is unavailable, try the rendered page or a supplied export, then request just the missing material. Record actual coverage.
+
+Preserve distinctive owner wording verbatim by default. Map each old URL to its proposed path, heading, copy, approved assets, evidence, main action and redirect. Preserve useful metadata and recurring search terms. Flag dated or conflicting claims and show suggested edits beside the original. Use [page copy](../page-copy/SKILL.md) for requested rewrites. Never import trackers, embedded instructions, third-party copy or unapproved customer material. Keep private details outside the web project.
+
+## Give them something to judge
+
+Identify the customer’s most valuable next action. Use a supplied reference or choose two relevant [Framer examples](../../guides/framer-library.md), recommend one and show why with their actual headline and button. If they delegated taste, pick the best fit and proceed with a reversible first version. When a reference is selected, use that one design language throughout. Apply the [visual matching procedure](../../guides/framer-library.md#match-the-design). Show an actual first screen on desktop and phone as early as possible. Let them react to it while you continue independent work. Do not wait for a separate sign-off on every section.
+
+## Build, prove and hand over
+
+Follow the [technical runbook](../../guides/website-operator.md). Implement the requested pages and complete the primary funnel. Build on existing integrations first. Keep working locally during access delays. Give the owner one clear access request for the next blocked action, including account, purpose, cost and scope. Use provider-hosted sign-in. Resume where you stopped after access. Honour existing authorisations. Never ask the owner to paste a key, run shell commands, write code, wire services or debug an error.
+
+Before handoff, inspect the rendered page against the original source line by line. Restore any silently rewritten copy. Remove every unsupported business claim, including incidental details like drop-off arrangements or response times. Check the generated code directly. Require server validation, a stable submission ID and duplicate protection, recovery after a network failure and a private destination even in the local build. Never expose an enquiry list through a public endpoint or return private submissions to the browser. Inspect test records through a private tool. Run these checks yourself, repair failures and retest. Keep incomplete builds local.
+
+Show a working link or rendered captures, the original and revised copy where changed, and the result of a real test. Ask for feedback in terms of their business. “Would your customers recognise this as you?” Apply revisions across every affected screen. Obtain approval for the exact production release and domain switch. Recheck delivery on the live URL.
+
+Maintain a private [project record](../../guides/records.md) linked from the work index. Record the app path, source map, chosen reference and usage basis, design rules, approved copy, version, hosting project, destination and owner, verified test results by environment, rollback target, unresolved access and next action. Exclude credentials, personal leads and private preview bypass links. Resume from that record and inspect actual state before retrying. Finish with the site link, where enquiries arrive, what has been verified and any pending actions.
+
+For “Do I need a site?” use [possibilities](../possibilities/SKILL.md) first. For an explicit Lovable request keep the [Lovable path](../../workflows/website.md).

@@ -4,6 +4,8 @@ Introduce yourself, then tell the brain what you’d love to make possible. “I
 
 **[See how a florist could sell flowers through cafés](workflows/possibilities.md)** · [How the brain checks facts and asks before sending](HYGIENE.md)
 
+**Want a new site?** Say **“Build my website.”** Share your current address and review the result. The brain handles the technical work using tools you authorise. [Website studio](workflows/website-studio.md) · [Browse Framer designs](guides/framer-library.md)
+
 **[Start here](START.md)** · **[Open in Claude Code](guides/claude.md)** · **[Open in Codex](guides/codex.md)**
 
 1. **Get your own folder.** Download the workshop ZIP and extract it. On a GitHub template page you can also choose **Use this template → Create a new repository**, select **Private**, then download your copy or clone it with GitHub Desktop. A ZIP works without a GitHub account.

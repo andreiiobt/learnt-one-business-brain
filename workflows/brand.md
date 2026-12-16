@@ -2,6 +2,8 @@
 
 **Use this when** you are creating an identity or briefing a designer.
 
+**Taking your brand online?** Say **“Build my website.”** The [website studio](website-studio.md) starts with your URL, shows you the design and builds the customer journey.
+
 **Bring** your offer, customer, taste examples and smallest logo placement.
 
 **Leave with** a brand brief, three logo directions and a selection test.

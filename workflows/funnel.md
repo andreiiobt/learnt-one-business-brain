@@ -2,6 +2,8 @@
 
 **Use this when** a visitor can enquire or book, and someone must follow up.
 
+For a new site with this funnel built in, say **“Build my website”** to open the [website studio](website-studio.md).
+
 **Bring** page or form, destination CRM or test sheet and follow-up owner.
 
 **Leave with** a field map, confirmation, first reply and destination test.

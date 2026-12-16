@@ -1,4 +1,6 @@
-# Write and build a business website
+# Write and build a business website in Lovable
+
+For a managed Next.js build from an existing website or Framer design, open the [website studio](website-studio.md).
 
 **Use this when** you need a new site or a new page for an existing offer.
 

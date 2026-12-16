@@ -32,7 +32,7 @@ Trace the path from finding a buyer through enquiry, quote, purchase and repeat 
 | Good customers rarely return | A milestone that gives them a reason to come back, plus the exact invitation | Repeat bookings per eligible customer |
 | Already booked out | A higher-value package, group format or way to reuse expertise | Contribution per constrained hour, if costs and time are known |
 
-**“Do I need a new website?”** Give a direct provisional verdict and the reason. For a problem after the enquiry, test that handoff first. For one confusing step, [improve the existing journey](../../workflows/optimise.md). For an untested offer, write one page or a manual trial. A [new site](../../workflows/website.md) can earn its cost when buyers need a missing destination or the current platform prevents an essential journey. Show the visitor’s first screen, action and what happens next when recommending a page. If evidence is thin, give a quick test that could change the verdict. Only claim to have inspected a site when you actually did.
+**“Do I need a new website?”** Give a direct provisional verdict and the reason. For a problem after the enquiry, test that handoff first. For one confusing step, [improve the existing journey](../../workflows/optimise.md). For an untested offer, write one page or a manual trial. A [new site](../../workflows/website-studio.md) can earn its cost when buyers need a missing destination or the current platform prevents an essential journey. Show the visitor’s first screen, action and what happens next when recommending a page. If evidence is thin, give a quick test that could change the verdict. Only claim to have inspected a site when you actually did.
 
 ## Put the idea in their hands
 
