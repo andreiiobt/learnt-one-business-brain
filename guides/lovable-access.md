@@ -4,7 +4,7 @@ The assistant runs this procedure. The participant authorises access, reviews ch
 
 ## Connect once
 
-Prefer a working Lovable project connection. The [documentation lookup](first-connection.md) searches help content. For project operations the official endpoint is `https://mcp.lovable.dev`. OAuth can let the client act across all the user’s accessible projects and workspaces. Explain this before connecting and limit work to the intended target. Check workspace policy if third-party clients are unavailable. [Lovable MCP server](https://docs.lovable.dev/integrations/lovable-mcp-server)
+Prefer a working Lovable project connection. For first-time workshop access or a stalled build, use [recovery and handover](workshop-recovery.md#connect-and-recover-a-first-draft). The [documentation lookup](first-connection.md) searches help content. For project operations the official endpoint is `https://mcp.lovable.dev`. OAuth can let the client act across all the user’s accessible projects and workspaces. Explain this before connecting and limit work to the intended target. Check workspace policy if third-party clients are unavailable. [Lovable MCP server](https://docs.lovable.dev/integrations/lovable-mcp-server)
 
 With approval, check existing client settings and add the connection only if missing. Avoid overwriting another server name. Run the appropriate commands on the participant’s machine, then let them complete the official sign-in privately.
 

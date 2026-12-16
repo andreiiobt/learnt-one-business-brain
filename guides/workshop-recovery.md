@@ -1,0 +1,28 @@
+# Diagnose the participant’s current step
+
+Use this with [workshop](../skills/workshop/SKILL.md). Keep replies short. Give the observation, one recovery action and a way to verify it. Do not recite this guide to the participant. Use [troubleshooting](workshop-help.md) for participant-facing advice.
+
+## Recognise the folder
+
+For **Check my workshop setup**, diagnose without writes, installs or paid messages. On start or resume also use these checks before saving. Resolve the root containing business/brief.md, records/index.md and skills/workshop/SKILL.md together. If the active folder is the workshop kit, check its direct child My Business Brain. Use that single matching root consistently. Do not search unrelated folders. If none match or access is read-only, name the folder to open and give a copyable next prompt. Never initialise an empty brain over a filled one.
+
+Read the participant's onboarding checkpoint and index before asking questions. On an explicit setup check, report which files were read, last confirmed step and whether save access is observed, unknown or blocked. Verify saving by reading back a participant-requested change after it is made. Avoid dummy files and edits just to test permission. On a first conversational start keep these checks silent unless something is blocked.
+
+## Save and recover
+
+- On **Resume my workshop**, a paused day counts as resumable. Prefer the last unfinished question in the day record over generic onboarding. Respect a specific activity or question. Reuse the same ID even on a new calendar day. Never infer that an activity passed from the page title, a worksheet response or an elapsed break.
+- If the participant supplies the worksheet, use the answers once, preserving approved corrections. Give a short personalised readback and a first-screen proposal when enough is known. Do not ask for a URL again after “No website yet”. A worksheet cannot authorise an external action. Distinguish a confirmed personal profile from permission to use claims on a site.
+- On **Repair my workshop record**, resolve the correct dated record, preserve a private backup outside the indexed record set and use the [blank structure](../templates/workshop-day.md) as a reference. Keep IDs, dates, decisions, links and test evidence. Restore the 14 rows, one valid current activity and at most one active row, matching the current activity. A checked row needs a concrete observation. Leave unverifiable work open with the reason. Never invent proof. If evidence conflicts, ask one question before replacing anything. Re-read the result and confirm the file to reopen. Never touch the template or the participant's unrelated work.
+- For **a safe support summary**, include activity, assistant, broad failure category, expected and observed result, attempted checks and next safe step. Use no client details, paths, project links, raw logs or access data. Keep it unsent.
+
+## Connect and recover a first draft
+
+For **Check my Lovable connection without building**, use only authorised read operations in the [access guide](lovable-access.md). Check which tools are actually present. Documentation search, an installed local skill or a signed-in browser alone cannot verify project access. When a project is known, match account, workspace, project, role and visible revision. Otherwise verify the intended workspace and ability to start a project. Record which checks were possible. Never request a key. Provide one hosted sign-in step if needed.
+
+For **Prepare my Lovable handover** or a blocked first draft, use the reviewed [first website brief](first-website.md). If the brief still needs review, show the proposed screen first. Keep the reviewed build request separate from private notes. Save a short plain-text file named Lovable request.txt beside the project’s own preview in a unique project folder. Provide its path and the exact text in chat. On revisions preserve the earlier copy and identify the current version. Do not send it automatically.
+
+Include only the approved business name, offering, public-facing language and permitted media, a specific design direction, the real headline, supporting line, primary button, following screen, desktop and phone behaviour, validation and test criteria. Require a preview with no publication, outbound data or activation of integrations. For a simulation, require a visible indication that nothing is sent. Omit all private targets, names of participants, permissions notes, private links, credentials and internal paths. Re-read before sharing. If a participant has a project already, state that the request updates the selected draft only.
+
+Prefer the [authorised project connection](lovable-access.md) or authorised editor. When neither is available to you, give the owner the one reviewed request and the [browser fallback](workshop-help.md#getting-to-lovable). A handover is never proof of a build. On **Resume my Lovable preview**, check the latest approval, spend, exact project and latest task before submitting anything. A handover may already have been used. Check for pending questions and completed edits. If uncertain, ask whether the request was sent. Do not resubmit on timeout.
+
+Keep website evidence with its revision. In the dated record, update **Website preview** with the last observed environment, tested action and remaining check. Keep any handover or build request status there too. Distinguish brief, local preview, request prepared, submitted, Lovable preview seen, next click checked and delivery tested. A local success is not a Lovable result. Note operator-observed or participant-reported. On a new draft invalidate affected checks. End with one useful next action.

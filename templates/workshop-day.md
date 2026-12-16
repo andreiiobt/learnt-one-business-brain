@@ -11,6 +11,7 @@ Goal: open
 Measure: open
 Starting point and source: unknown
 Target and date: open
+Website preview: not started
 App audience: undecided
 Connection: undecided
 First use and owner: open

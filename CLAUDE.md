@@ -1,5 +1,7 @@
 # Working in this Business Brain
 
+For “Check my workshop setup”, “Repair my workshop record”, “Give me a safe support summary”, “Prepare my Lovable handover” or “Resume my Lovable preview”, use [workshop recovery](guides/workshop-recovery.md). On “Check my Lovable connection without building” use its read-only check. Keep any active workshop record current when work changes. A diagnostic alone never approves an action.
+
 For “Help me choose a brain” or download and setup questions use [brain setup](guides/brain-setup.md). For “Am I ready for my first website draft?”, “Make my first website draft”, or website setup answers, follow [first website](guides/first-website.md). Within an active workshop keep its day record updated. Readiness is a review and the first draft is preview only.
 
 For “Start my workshop”, “Resume my workshop”, “Join activity”, “Show my progress” or “Review my workshop goal”, run [workshop](skills/workshop/SKILL.md). During a workshop keep this skill in charge of activity prompts, progress, “Next activity”, “I’m stuck” and “Where were we?”. Check the active project in the [index](records/index.md) on return. Invoke the website or app skill for the current step only. Honour unrelated direct requests without losing the checkpoint.

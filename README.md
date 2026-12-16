@@ -1,5 +1,7 @@
 # Learnt.one Business Brain
 
+**Stuck?** Say **“Check my workshop setup.”** [Get help with the folder, lost progress, Lovable access or a stalled preview](guides/workshop-help.md).
+
 **[Download the complete workshop day](https://github.com/andreiiobt/learnt-one-business-brain/releases/latest/download/Learnt.one-Workshop-Day.zip)** for the interactive workbook, presenter, practice app and brain. Extract the ZIP and open **Start here.html**.
 
 **At the workshop?** [Choose your assistant and open the brain](guides/brain-setup.md). Say **“Start my workshop.”** Answer one question at a time. The brain saves your details and prepares your first website brief. [Follow the day](guides/workshop.md) or say **“Resume my workshop”** in the same folder.

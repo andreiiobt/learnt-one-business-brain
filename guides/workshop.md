@@ -1,5 +1,7 @@
 # Your Learnt.one workshop
 
+**Stuck?** Say **“Check my workshop setup.”** [Get help with the folder, lost progress, Lovable access or a stalled preview](workshop-help.md).
+
 **10 am to 3 pm, Sydney time.** Bring your laptop, a website address if you have one, and a piece of work you can safely describe. [Download your brain and choose an assistant](brain-setup.md). If you already have the workshop kit, use My Business Brain inside it. Sign in to Lovable privately when needed. You can practise with fictional details throughout.
 
 Say **“Start my workshop.”** The brain guides one step at a time and keeps your place. Use **“Show my progress”**, **“I’m stuck”**, **“Next activity”** or **“Resume my workshop”** in the same folder. If the room moves on, say **“Join activity 08”**. You can come back to unfinished checks later.
@@ -48,7 +50,7 @@ Say **“Start my workshop.”** The brain guides one step at a time and keeps y
 
 ### Break · 11:00–11:10 · Morning break
 
-Save the goal. On return, bring up your public website, approved material or business profile.
+Save your goal. Ask “Check my Lovable connection without building.” Have your site or approved copy ready. You can continue with a local preview if access is delayed.
 
 ## Actions · Refresh the website
 
@@ -68,9 +70,9 @@ Save the goal. On return, bring up your public website, approved material or bus
 
 **Say** Make my first website draft. Use our reviewed brief. Show me desktop and phone previews and check the next click. Keep it private.
 
-**Check** You can show a first version on desktop and phone, or identify the exact draft still waiting on access.
+**Check** Show the desktop and phone views. Check the saved website status. Can you tell if it ran locally, opened in Lovable or is still waiting?
 
-**Host** Demonstrate “Plan a team session” opening a group-size question. At 11:35 freeze the scope. Use a local preview if access is slow.
+**Host** Demonstrate the next click. At 11:35 freeze the scope. If blocked, ask for a local preview and a Lovable handover. Never resubmit a pending build.
 
 ### 07 · 11:45–12:00 · Test the next click
 

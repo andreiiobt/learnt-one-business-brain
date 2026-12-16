@@ -11,7 +11,7 @@ When the participant wants to extend their site with a [funnel](../funnel/SKILL.
 
 ## First rendition
 
-For a first website draft, read the [reviewed brief](../../guides/first-website.md) linked to the current project. Carry its approved words, design direction and next click forward. This narrower scope takes precedence over full import and launch defaults below. Keep the original live, build one responsive opening and a working or clearly simulated next step. Leave production and domain changes alone. For a setup or readiness question only, prepare the brief and stop.
+For a first website draft, read the [reviewed brief](../../guides/first-website.md) linked to the current project. Carry its approved words, design direction and next click forward. This narrower scope takes precedence over full import and launch defaults below. Keep the original live, build one responsive opening and a working or clearly simulated next step. Leave production and domain changes alone. For a setup or readiness question only, prepare the brief and stop. When a requested build is blocked by account access, provide a separate [Lovable handover](../../guides/workshop-recovery.md#connect-and-recover-a-first-draft) with the local preview. Verify the same project before a retry. Use no customer data or live services in a workshop rehearsal.
 
 ## Start with their business
 

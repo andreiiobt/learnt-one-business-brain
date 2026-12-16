@@ -8,6 +8,16 @@ Use the [14 timed activities](workshop.md) as your running order. Keep one expla
 - Ask for a website URL, a piece of approved copy and an ambition. Bring a fictional business for anyone without materials. Have participants sign in to their own Lovable workspace and check usage. Rehearse [one preview](website-rehearsal.md) and both app paths with fictional records in advance. Test the projector, Wi-Fi and offline files.
 - Put people in pairs. Allow one minute to describe the person doing the work. Partners inspect the outcome without exchanging logins. Appoint a helper for connection issues. Never project a real inbox, private profile or customer information.
 
+## Rehearse the difficult parts
+
+- **Wrong folder.** Show the outside of the kit, then choose My Business Brain. Say “Check my workshop setup”. Have someone confirm one saved role by reopening the same folder in a new chat.
+- **Interrupted setup.** In the optional worksheet, skip a field, refresh, then review and copy the answers. If browser storage is blocked, use Save answers before leaving. Keep the file private. Clear the worksheet before projecting.
+- **No Lovable connection.** During setup ask “Check my Lovable connection without building.” Confirm which account and workspace will be used, who can see the project and who approves spend. A signed-in browser alone does not give the assistant access. Hold a local rehearsal if needed.
+- **Stalled build.** Inspect the same project for progress or a question. Avoid resending. If only the browser works, have the brain prepare the sanitised build request. Review it and use it once. Never upload the whole folder.
+- **Wrong record.** Read a real dated workshop record in the workbook. Try selecting business/brief.md instead. Show how to reopen the correct file and why a stale snapshot does not imply lost work.
+
+Use the [troubleshooting guide](workshop-help.md) for specific checks. For a stuck participant collect the activity, expected result, observed result and next action without personal details. If you cannot verify a private Lovable preview on an actual participant account, describe that path as pending.
+
 ## Open the day
 
 “Imagine it’s three o’clock. You’re showing someone a change your customers can see and an app that does one useful job. What would make that worth your day? Let’s teach your brain who you are first.”
