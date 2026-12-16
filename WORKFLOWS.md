@@ -13,7 +13,7 @@ Choose the row that sounds like today. Open its card, copy **Say this to start**
 | You have just finished a call and need people to act | [Turn a meeting into follow-up](workflows/meeting.md) | A customer recap, internal action list and proposed CRM update |
 | People ask what you do, who it is for or what they get | [Turn customer evidence into an offer](workflows/offer.md) | An evidence-backed offer and a decision on one improvement |
 | You are creating an identity or briefing a designer | [Build a brand and logo brief](workflows/brand.md) | A brand brief, three logo directions and a selection test |
-| You want the AI to rebuild your site and connect a funnel | [Build my website](workflows/website-studio.md) | Next.js preview, customer journey, test results and approved launch |
+| You want the AI to rebuild your site and connect a funnel | [Build my website](workflows/website-studio.md) | Lovable preview, customer journey, test results and approved launch |
 | You want Lovable to work with your other apps | [Connect my Lovable project](workflows/lovable.md) | An integration map, a tested handoff and a saved project record |
 | You want to build a site or page in Lovable | [Write and build a business website](workflows/website.md) | A sitemap, copy and a tested customer journey |
 | A visitor can enquire or book, and someone must follow up | [Connect a form to the pipeline](workflows/funnel.md) | A field map, confirmation, first reply and destination test |

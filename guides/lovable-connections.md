@@ -24,7 +24,7 @@ Store durable project rules here. Keep the current campaign, test IDs and result
 
 ## Work through the handoffs
 
-**Enquiry → CRM → inbox → next action.** A Next.js campaign page can link directly to the right Lovable intake route with an allowlisted service code and non-personal campaign tag. Pick one form and one writer. For example, accept a quote request in the app, create one enquiry in the existing CRM and assign its owner. Use the organisation’s actual field names. Keep contact identity distinct from enquiry identity. A second job for one contact needs a new enquiry. Prepare the reply using the [email skill](../skills/email-desk/SKILL.md). If a staff alert is approved, send minimal details and a private CRM link. On failure retry just the alert. Use the [pipeline skill](../skills/pipeline/SKILL.md) to index the CRM ID and next action in the private brain.
+**Enquiry → CRM → inbox → next action.** A Lovable campaign page can link directly to the right intake route with an allowlisted service code and non-personal campaign tag. Pick one form and one writer. For example, accept a quote request in the app, create one enquiry in the existing CRM and assign its owner. Use the organisation’s actual field names. Keep contact identity distinct from enquiry identity. A second job for one contact needs a new enquiry. Prepare the reply using the [email skill](../skills/email-desk/SKILL.md). If a staff alert is approved, send minimal details and a private CRM link. On failure retry just the alert. Use the [pipeline skill](../skills/pipeline/SKILL.md) to index the CRM ID and next action in the private brain.
 
 **One focused build request**
 

@@ -1,6 +1,6 @@
 # Write and build a business website in Lovable
 
-For a managed Next.js build from an existing website or Framer design, open the [website studio](website-studio.md).
+For a full redesign, website import or launch, open [website studio](website-studio.md). Lovable is the default host.
 
 **Use this when** you need a new site or a new page for an existing offer.
 
@@ -22,7 +22,7 @@ Substitute your own customer, project or source.
 
 **Where it goes.** Keep the sitemap, page copy, build prompt, preview link and test result linked to the site project.
 
-**Done when.** Have someone explain the offer and complete the main action in preview. Record a pending build if Lovable is unavailable.
+**Done when.** Have someone explain the offer and complete the main action in preview. Use the [Lovable hosting checks](../guides/website-operator.md#publish-on-lovable) for an approved launch. Record a pending build if Lovable is unavailable.
 
 **What it looks like.** The heading explains the counter fit-out service; “Tell us about your shop” opens the enquiry form.
 

@@ -4,6 +4,8 @@ Open your private brain in Codex or Claude Code and say **“Connect my Lovable 
 
 The brain handles [technical setup](lovable-access.md) where your tools allow it. Sign in directly with Lovable when asked. Its project connector can act across your accessible workspaces, so check the account and project. Review any proposed credit use, live data changes and release. Your local shortcut is `$learnt-lovable-project` in Codex or `/learnt-lovable-project` in Claude Code.
 
+**Bringing an existing website?** Say **“Build and host my website on Lovable.”** The [website studio](../workflows/website-studio.md) starts from your URL and checks the customer journey before launch.
+
 ## Get more from your credits
 
 - **Before building** — “Read my current project. Where is a customer most likely to get stuck? Show me the evidence and the smallest change worth testing. Use read tools only.”

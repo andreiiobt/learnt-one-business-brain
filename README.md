@@ -6,7 +6,7 @@ Introduce yourself, then tell the brain what you’d love to make possible. “I
 
 **Using Lovable?** Say **“Connect my Lovable project.”** Share its name or link. The brain checks what’s already working and follows a customer action through to the tools your team uses. [Get started](guides/lovable.md) · [Use the skill inside Lovable](guides/lovable.md#use-the-skill-inside-lovable)
 
-**Want a new site?** Say **“Build my website.”** Share your current address and review the result. The brain handles the technical work using tools you authorise. [Website studio](workflows/website-studio.md) · [Browse Framer designs](guides/framer-library.md)
+**Want a new site?** Say **“Build my website.”** Share your current address and review the preview. The brain uses Lovable to build and host the site, checks your funnel and asks before publishing or moving your domain. [Website studio](workflows/website-studio.md) · [Browse Framer designs](guides/framer-library.md)
 
 **[Start here](START.md)** · **[Open in Claude Code](guides/claude.md)** · **[Open in Codex](guides/codex.md)**
 

@@ -1,68 +1,41 @@
-# Website setup and launch for the assistant
+# Build and host a business website on Lovable
 
-Run these steps yourself. The participant supplies their business address, reviews the site and authorises access and release. Use their existing provider where practical. The default below uses Next.js and Vercel, with a database only when the business needs one.
+Use Lovable for the site, preview, publishing and hosting by default. Operate the [Lovable project](../skills/lovable-project/SKILL.md) in the participant’s authorised workspace. Use its credit and approval rules. Start from the current project, approved materials and [design reference](framer-library.md). Keep the private brain separate. A GitHub connection, local Node installation and separate hosting account are optional.
 
-## Run an access check in the background
+## Choose the starting point
 
-Start with tools already available in this session. Look up existing project links and approved services before proposing new ones. Test access without changing accounts. Keep the owner in the design conversation while local work continues.
+| Starting point | What to do |
+|---|---|
+| An existing Lovable project | Verify workspace, project ID, current revision, connected domain and publishing destination. Work in that project. Use a suitable draft for the redesign. If only hosting is requested, inspect and prepare the existing version for launch. |
+| An owned public website | Use the website importer below. Preserve its wording, imagery, paths and search intent. Leave the current site serving visitors until the new one passes review. |
+| A new business or a private site | Create the project from an approved brief, copy and permitted assets. Use an authorised export or screenshots for private material. Keep internal records out of the website. |
+| A Next.js site moving to Lovable | Prefer the public URL for a marketing site. Inventory server actions, APIs, CMS, users, uploads, scheduled jobs, redirects and data dependencies. Rebuild or reconnect the required behaviour. Where appropriate use the [project importer](https://docs.lovable.dev/features/projects/import-project) with an authorised, sanitised code export. Lovable rebuilds imported apps in its own stack. Plan data migration separately and verify counts, access and behaviour before switching. |
+| The owner explicitly requires the existing Next.js runtime | Explain the trade-off before rebuilding. If both the runtime and Lovable hosting are required, clarify which takes priority. Use the [separate Next.js procedure](nextjs-operator.md) only when retaining that stack and external hosting is the chosen route. |
 
-| What the next step needs | Do this yourself | What the owner sees only if needed |
-|---|---|---|
-| Local project, package installation or browser testing | Check folder scope, runtime, dependencies and browser support. Start the preview, run tests and collect screenshots. | A request to allow the named workspace, install or browser access |
-| Source control | Use the existing private site repository or initialise local Git in the app. Keep a restorable revision. Direct CLI deployment can proceed without a new remote repository. | Authorise a specific private repository only if a remote backup or Git integration is requested |
-| CRM, booking tool or host | Check the selected account and project, reuse a working connection and request only needed permissions. Use provider UI through available browser tools when there is no suitable connector. | An official consent screen or account choice |
-| Domain cutover | Read current records and prepare the exact changes and rollback. | The old and new destinations, proposed release and an approval request |
+## Import the website
 
-Ask in business language. For example, “Can I connect the preview to your test bookings calendar and create one trial appointment? It will be visible only to your test team.” Bundle related permissions where the accounts, cost and effects are clear. A sign-in grants access. External changes still need the agreed scope. Recheck the account after authorisation. If a tool cannot complete a step, record the precise blocker and request the smallest missing access. Never imply that a Markdown file grants a permission.
+1. Check the canonical homepage, public routes, navigation, current lead destinations and approved scope. Match authorisation to the source website. A third-party design reference informs the visual direction. Import only sites the participant owns or has permission to reproduce.
+2. Check for a previous import in the target workspace before creating a project. Use the available importer or the authorised dashboard **+ → Import project to Lovable → Website**. Enter the public homepage under **Website URL** and choose **Import website**. Let the participant confirm ownership or permission when Lovable asks. For a single landing page, request just that page during confirmation. If the current client cannot operate the dashboard, request browser access or show this single handoff, then resume using the returned project.
+3. The first page becomes home. Check which of the additional linked pages came across, up to four initially. Add missing pages from the same site in the original import conversation, up to ten per request. Compare the actual route inventory against the source. Fix partial imports and missing assets. Keep a list of old paths, their replacements and any redirects. [Website importer](https://docs.lovable.dev/features/projects/import-website)
+4. Compare original and preview on desktop and phone. Preserve the approved words and customer action. Resolve any new typography, imagery or layout against the agreed visual rules. Reconnect editable collections and product data where needed. A visible product card or form only proves its appearance.
 
-## Prepare a safe workspace
+## Restore the customer journey
 
-- Check the current tools, project permissions, account and existing integrations. Reuse the intended app and its lockfile. Preserve local work and existing domains. For a new project create a separate sibling directory outside the private brain. When folder access is restricted, request access to that one location. Deploy only the app. Exclude secrets, private records, test leads, local databases and build artefacts from version control and uploads.
-- Check available disk space and registry access before installing. On a stalled install, inspect the existing process and log before retrying. Stop only your own failed job. Reuse the package manager cache when possible. Clean up only temporary files you created, or use an authorised cloud workspace if the device cannot run the build. Never copy credentials or project dependencies from an unrelated business.
-- Check Node and the package manager. If missing, use the supported installer or an isolated development environment with permission. Use a supported Node LTS meeting the [Next.js requirements](https://nextjs.org/docs/app/getting-started/installation). In a clean parent directory choose a unique slug, then run the [scaffold](https://nextjs.org/docs/app/api-reference/cli/create-next-app). For example:
+Use the [connection recipes](lovable-connections.md). Where there is no existing destination, propose Lovable’s [built-in backend](https://docs.lovable.dev/features/cloud) with a staff-only way to retrieve enquiries. Check costs and permissions before enabling services. Keep credentials server-side.
 
-```sh
-npx --yes create-next-app@latest studio-site --ts --app --eslint --use-npm --yes
-cd studio-site
-npm run dev
-```
+- **Enquiries** — Submit with a stable ID, verify the destination, assigned owner and next action. Check a retry, invalid data, a second submission and a service outage. Verify that visitors cannot view other leads.
+- **Bookings** — Reconnect the intended event type. Check service, timezone, calendar confirmation and cancellation in a test account.
+- **Orders** — Reconnect the product catalogue and hosted checkout. Verify a sandbox payment event against its order and confirm retry-safe fulfilment.
+- **Accounts** — Confirm the new callback and reset links, sign-in and access boundaries with separate test users. Retest after a domain change.
 
-- Inspect the generated files and scripts. Remove demo content and unused starter assets. Put the owner’s approved copy, routes and asset paths in an editable content module. Use App Router layouts and server components, adding interactive components where needed. Include navigation, proper titles and descriptions, canonical URLs, social previews, sitemap, robots rules, a useful 404 and permanent redirects for changed paths. Keep preview pages out of search and restrict private previews with access controls.
-- Open the running site, check the console and exercise the primary click immediately. Capture the page, apply [visual checks](framer-library.md#match-the-design) and fix defects. Run the project’s lint, type checks, relevant tests and production build. Start the production build locally and retest navigation, phone layouts and form behaviour. For the npm scaffold use `npx eslint .`, `npx tsc --noEmit`, `npm run build` and `npm run start` after stopping your dev server. Keep the preview accessible for the owner.
+Keep outbound actions isolated. Run the [draft and release checks](lovable-access.md#test-and-release) before accepting changes. Fix broken links, forms, accessibility issues and unsupported copy. Show the preview, comparison, test receipt and pending items before release.
 
-## Make the funnel work
+## Publish on Lovable
 
-Pick one goal from the business context. Follow the [funnel skill](../skills/funnel/SKILL.md) and use the shortest complete path. Carry the selected service, campaign and source into the next step without personal details in URLs. Document who receives the result and how they follow up.
+1. Check the target project, public audience, site title, favicon, sharing image, canonical links, sitemap, indexing and security findings. Verify the destination says **Lovable hosting**. If the project points elsewhere, show the impact and get approval to change it. Separate project editor permissions from website visibility. A preview link is for review.
+2. Show the exact version, intended audience, proposed address, costs, rollback point and any domain changes. Obtain approval for the applicable actions. Publish using the authorised [project connection](lovable-access.md) or **Publish** in the editor. Verify the resulting `lovable.app` address or existing live domain once deployment completes. For a new site, test the Lovable address before moving the business domain. An existing connected domain may already receive the release. [Publishing](https://docs.lovable.dev/features/publish)
+3. For an existing custom domain, check the paid plan requirement, capture current web DNS values and agree on the primary hostname. Use **More → Domains** to connect the existing domain. Prefer automatic setup when available. Otherwise apply only the exact verification and routing records Lovable displays at the authoritative DNS provider. Preserve email, other subdomains and unrelated records. Connecting a domain can leave its registration with the current provider. Handle purchases or transfers only when explicitly requested. [Connect a domain](https://docs.lovable.dev/features/custom-domain-connect)
+4. Verify ownership, live status, certificate, primary domain, root and www behaviour and any old links. Choose the primary domain in the domain settings when needed. Recheck auth callbacks, payment return paths, webhooks, metadata and indexing on the final host. Open the public site signed out and verify one approved end-to-end test in the receiving service. Run a [search visibility review](https://docs.lovable.dev/features/seo-aeo). Keep DNS verification pending until observed.
+5. Record the published revision, working address, domain and DNS owner, prior routing values, confirmed destinations and next review. For future changes verify the preview, publish the reviewed revision again with approval and recheck the public URL. If release fails, follow the approved rollback and verify recovery. Keep the previous site available until cutover succeeds.
 
-| Goal | Implement | Verify at the destination |
-|---|---|---|
-| Book | Service choice → correct scheduling link or embed → available time → provider confirmation | Matching test appointment in the intended calendar, correct timezone and service |
-| Enquire | Relevant proof → short form → durable lead → truthful receipt → assigned follow-up | One matching lead, stage, owner and next action |
-| Sell | Product choice → provider-hosted checkout → verified payment event → order receipt | Matching sandbox order and amount, replay-safe processing and a cancellation path |
-| Download | Offer → minimal form if needed → accessible file or delivery link | Correct file opens and any promised delivery arrives |
-
-Use the owner’s existing booking, checkout, form or CRM provider first. Preserve working links and account routing. Use hosted checkout and test mode for payments. A return URL alone cannot prove payment. Keep checkouts, form writes and notification tests inside the approved test scope.
-
-### When building a custom enquiry form
-
-1. Implement a [Next.js server action](https://nextjs.org/docs/app/guides/forms) or route handler. Validate field type, length, required fields, contact format and service IDs on the server. Include labels, useful inline errors, accessible pending, success and retry states, a privacy link and appropriate spam and rate controls. Keep typed answers after temporary failures. Use server-only credentials.
-2. Use the existing CRM’s external ID or a durable Postgres table. Give each new form intent a random submission ID. Keep that ID on double-clicks and uncertain retries. Use an atomic unique insert or provider upsert. Compare normalised payloads on conflict. A matching retry returns the original receipt, a conflicting one asks for a new submission. Rotate the ID after success. Avoid duplicate notifications by queuing delivery once per submission and tracking delivery status separately.
-3. If there is no destination, build and test locally with a temporary isolated datastore and fictional data. Use loopback only for local previews. Keep test storage outside public paths, disable it in hosted environments and inspect it privately. Return only the receipt ID. Label the preview clearly. For hosted use, connect a durable destination with permission. Never rely on server memory or the deployed filesystem for leads. If hosting configuration is missing, fail closed with a useful contact fallback. Only show success after durable acceptance. Only promise email or a booking once verified.
-4. With a new database, provide an owner-accessible inbox through their approved CRM, a protected view or an authorised notification integration. Confirm that the owner can retrieve and act on a test lead. Keep sensitive fields out of analytics, logs and public pages. Record page visit, form start and confirmed conversion separately where tracking is authorised.
-
-## Connect hosting
-
-Prefer an authenticated provider connector or CLI. Use the owner’s account and an approved business plan. Vercel Hobby is for personal, non-commercial use. Show any proposed cost before provisioning. If access is missing, open the official sign-in or consent flow and say what access is needed. Never collect passwords, codes or tokens in conversation. If a client lacks permission to run commands, use a connected development workspace or request local tool access. Continue any independent work.
-
-1. In the app directory check the installed CLI and identity with `vercel whoami`. Use `npx --yes vercel@latest` in place of `vercel` if absent. Use `vercel login` for owner sign-in when needed. Inspect the link with `vercel project inspect --non-interactive`. If unlinked, confirm the exact team and new or existing project before using `vercel link --project <project> --team <team>`. Recheck the resolved project. On a mismatch stop the remote operation and correct the target. Never link the brain folder.
-2. Connect only required integrations. For example, with permission for a new Postgres resource, check existing installations and `vercel integration add neon --help` for current plans. Use the [integration flow](https://vercel.com/docs/cli/integration) with explicit environment scope, resource name, approved plan and `--no-env-pull`. Keep test and live stores isolated. Prefer provider-managed variables. Apply versioned migrations to the intended database through the approved connection. Confirm the schema and read/write path without displaying secrets. Set any other required variables in the right environment and redeploy after changes.
-3. After preview approval, run `vercel deploy` from the verified app folder. Check deployment status, access and the preview URL. Test the deployed build with the intended integration. Repair failures and rerun. Before retrying a failed provisioning or deployment check for a resource or deployment already created. [Deployment guide](https://vercel.com/docs/projects/deploy-from-cli)
-
-## Verify and launch
-
-- In each environment test a valid synthetic enquiry, same-ID retry, changed payload under that ID, missing required field, a distinct enquiry and a destination outage. Expect two distinct accepted leads, no duplicate side effects and no success on failed writes. Inspect actual destination records. For an external scheduler or checkout, use the equivalent provider sandbox cases. Report only the stages observed.
-- Show the owner the URL, desktop and phone previews, copy changes, test receipt, account, domain, costs, proposed DNS changes and rollback target. Obtain launch approval. Keep the current site available until cutover. Release the reviewed revision with `vercel deploy --prod` from the verified clean app or the owner’s established release process. Check production variables and build status.
-- For a custom domain, use the authorised provider connection to add the domain and its preferred host, retrieve the exact records, preserve prior values, and change only approved web entries. Preserve mail and other unrelated records. Check TLS, redirects, apex and www, old paths, indexing and the final funnel in a signed-out browser. If DNS access is missing, request scoped authorisation and keep the tested hosted URL available. [Domain setup](https://vercel.com/docs/domains/set-up-custom-domain)
-- If the release fails, use the agreed rollback to the prior deployment or DNS values within the authorised scope. Recheck the restored site. Record local, hosted preview, production and destination results separately with date and next owner. Remove synthetic records only where authorised. [Hosting plan limits](https://vercel.com/docs/plans/hobby)
-
-[Back to the website studio](../skills/website-studio/SKILL.md)
+[Website studio](../workflows/website-studio.md) · [Lovable domains](https://docs.lovable.dev/features/custom-domain)

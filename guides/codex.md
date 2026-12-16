@@ -9,6 +9,6 @@ You need a computer, an internet connection and a supported ChatGPT account or y
    To try an idea, say “Show me what’s possible” or type `$learnt-possibilities`. To explore other jobs, type `$learnt-workflows` or say “Help me choose a workflow.” Project skills ship inside the extracted folder. If the shortcut is missing, open the folder containing this kit’s README in a fresh session and ask the assistant to read WORKFLOWS.md.
 5. Close the chat, start another in the same local folder and say **“Where were we?”** If Codex asks you to describe the business again, check you opened the folder containing AGENTS.md. Ask it to read that file. If it can only suggest edits, choose a local session with workspace write access.
 
-**For a website**, say **“Build my website.”** Allow access to the separate site folder and local development tools when prompted. The assistant can set up the project and run the preview there. You review the site and sign into the services it needs. [How the website review works](../workflows/website-studio.md)
+**For a website**, say **“Build my website.”** Share your URL or Lovable project link. Sign in to Lovable when needed, review the preview and approve the launch. [How the website review works](../workflows/website-studio.md)
 
 [Codex app](https://developers.openai.com/codex/app/) · [Codex CLI](https://developers.openai.com/codex/cli/) · [Return home](../HOME.md)

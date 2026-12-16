@@ -9,6 +9,6 @@ You need a computer, an internet connection and Claude Code access through your 
    To try an idea, say “Show me what’s possible” or type `/learnt-possibilities`. To explore other jobs, type `/learnt-workflows` or say “Help me choose a workflow.” Project skills ship inside the extracted folder. If the shortcut is missing, open the folder containing this kit’s README in a fresh session and ask the assistant to read WORKFLOWS.md.
 5. Next day, open the same folder and start a fresh Claude Code chat. Say **“Where were we?”** If the first reply seems generic, say “Read CLAUDE.md in this folder, then resume my brain.” If edits are unavailable, check the selected folder and its write permission.
 
-**For a website**, say **“Build my website.”** Allow access to the separate site folder and local development tools when prompted. The assistant can set up the project and run the preview there. You review the site and sign into the services it needs. [How the website review works](../workflows/website-studio.md)
+**For a website**, say **“Build my website.”** Share your URL or Lovable project link. Sign in to Lovable when needed, review the preview and approve the launch. [How the website review works](../workflows/website-studio.md)
 
 [Claude Code quickstart](https://code.claude.com/docs/en/quickstart) · [Return home](../HOME.md)

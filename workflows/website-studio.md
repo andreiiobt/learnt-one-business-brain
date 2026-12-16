@@ -1,8 +1,8 @@
 # Build my website
 
-Open your private brain in a local Codex or Claude Code session with permission to edit files and run the site. Say **“Build my website.”** If you already know what you want, paste this and add your URL.
+Open your private brain in Codex or Claude Code. Say **“Build my website.”** For an existing Lovable project, say **“Host my website on Lovable”** and share its project link.
 
-> Rebuild my website in Next.js. Use our current words and brand. Choose a premium Framer reference that suits our customers. Show me the homepage on my phone and desktop, build the funnel and test where enquiries go. Handle the technical work. Ask me for access when you need it and show me the result before we go live.
+> Build and host my website on Lovable. Start with my current site, keep our words and brand, and choose a premium Framer reference. Show me the design on phone and desktop. Connect and test the customer journey, then ask for approval before publishing and switching my domain.
 
 ## What you do
 
@@ -13,10 +13,10 @@ Open your private brain in a local Codex or Claude Code session with permission 
 
 ## What the brain does
 
-The [website studio](../skills/website-studio/SKILL.md) maps your existing pages, builds the new site in a separate folder and tests the customer journey. It manages [hosting and launch](../guides/website-operator.md) through authorised tools. If a connection is missing, you can still review the local site. It tells you which steps are awaiting access.
+The [website studio](../skills/website-studio/SKILL.md) imports your public site or opens your existing project, checks the copy and reconnects your forms and booking tools. You review a preview before publishing. Your site can launch on a Lovable address. Using your own domain requires a paid Lovable plan. The brain handles [hosting and verification](../guides/website-operator.md) through authorised tools. [Custom domains](https://docs.lovable.dev/features/custom-domain)
 
 **Come back later** and say “Show me my website project.” The [work index](../records/index.md) keeps the site location, design choices, test results and launch history together.
 
 **Shortcuts** are `$learnt-website-studio` in Codex and `/learnt-website-studio` in Claude Code.
 
-[Back to brand](brand.md) · [Build in Lovable](website.md)
+[Back to brand](brand.md) · [Plan the pages](website.md)

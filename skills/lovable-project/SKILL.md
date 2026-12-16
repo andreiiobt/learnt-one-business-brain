@@ -5,7 +5,7 @@ description: Connect, build, audit or optimise Lovable projects, manage credits 
 
 # Run Lovable for the participant
 
-Follow [operating instructions](../../OPERATING.md) and [hygiene](../../HYGIENE.md). Own the setup, investigation, implementation, checks and handover. Use the [Lovable project connection](../../guides/lovable-access.md) for account actions. Respect an existing Lovable project even when a website or funnel is involved. Keep an existing Next.js site as a separate surface if both are needed.
+Follow [operating instructions](../../OPERATING.md) and [hygiene](../../HYGIENE.md). Own the setup, investigation, implementation, checks and handover. Use the [Lovable project connection](../../guides/lovable-access.md) for account actions. Respect an existing Lovable project even when a website or funnel is involved. For websites, use the [Lovable import and hosting runbook](../../guides/website-operator.md). Prefer one Lovable site unless the participant asks to retain separate systems.
 
 For a request to install the skill in Lovable, follow the [workspace installation](../../guides/lovable-access.md#add-the-portable-workflow-on-request). For a connection-only request, confirm the target with a read and report the available access. Leave credit-consuming work for an authorised request.
 

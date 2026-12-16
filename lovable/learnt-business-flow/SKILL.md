@@ -13,6 +13,12 @@ Work inside the chosen Lovable project. Start with the outcome in the request, p
 - For a review-only request, report the strongest finding, a specific proposed change and how to test it. Stay within the authorised scope. For a build, implement the smallest complete journey that proves the idea. Leave unrelated screens and dependencies alone.
 - Use the chosen reference, approved text and existing design tokens. Preserve typography, grid, spacing, photography, action labels and motion through forms, error messages and confirmation. Remove decorative filler. Preserve exact claims. Flag missing business details.
 
+## Build and host the website on Lovable
+
+Use the current Lovable project for website work. For an imported site, check page coverage, layout, approved wording and missing functionality against the original. Reconnect forms, bookings, product data and sign-in where needed. For an existing project requested only for hosting, preserve its design. Keep the current site serving visitors until handover.
+
+Use Lovable hosting by default. Review the deployment target, public audience, security findings, metadata and prior working revision. Show the owner the preview, working customer journey, live effects, costs and intended domain. Obtain approval before publishing or changing domain records. Check the deployed URL after completion. With a paid plan and approved domain, verify the primary host, HTTPS, www, redirects and the final customer action. Keep mail DNS intact. Record the published revision and any pending steps. Republish approved updates and retest.
+
 ## Connect the right accounts
 
 Trace the entry page → customer choice → submit → authoritative record → staff action → customer outcome. For each hop identify the actual integration, account, event, stable ID, required fields, destination and owner. Inspect available connectors and existing backend before proposing another service.
