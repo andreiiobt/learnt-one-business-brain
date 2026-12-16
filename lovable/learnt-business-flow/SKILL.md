@@ -1,11 +1,15 @@
 ---
 name: learnt-business-flow
-description: Use when building a funnel, customer app, staff tool or connected website in Lovable, or improving a live customer journey.
+description: Use when building or redesigning websites, funnels and apps in Lovable, choosing a Framer reference, repairing visual differences or testing a connected customer journey.
 ---
 
 # Build the experience a customer will remember
 
 Work inside the chosen Lovable project. Start with the outcome in the request, project instructions, current UI and existing code. Use the business’s actual language. If the owner has shared an ambition, identify one opportunity the existing design misses. Demonstrate it in the experience. For example, a buyer choosing a workshop could start with what they want to make, then see only suitable sessions with that choice carried into booking.
+
+## Choose the design and check the result
+
+For a new website or redesign use [50 Framer references](framer.md) to choose one direction automatically unless the owner already chose. Run the [design review](design-review.md) before and after implementation. Apply the [measurement checks](measure.md) when supported. For an extension or a repair, use the existing approved site as the target. Inspect the actual preview, fix evidenced differences in the same task where possible, and retest before returning it. Stop at review. Never claim an unseen match. If the external assistant supplied a frozen target, implement it directly. Leave independent comparison to that assistant when you cannot inspect the reference.
 
 ## Work economically
 
@@ -23,7 +27,7 @@ Inspect the approved site or permitted reference at desktop and phone sizes. Reu
 
 ### Choose a useful first build
 
-Choose the closest pattern and adapt it to the business. Never require the participant to choose a framework or database.
+Select the closest of [20 funnel and 15 app blueprints](patterns.md) and adapt it to the business. Never require the participant to choose a framework or database.
 
 | Outcome | What the visitor actually does | What the business sees |
 |---|---|---|

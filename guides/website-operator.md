@@ -2,6 +2,10 @@
 
 Use Lovable for the site, preview, publishing and hosting by default. Operate the [Lovable project](../skills/lovable-project/SKILL.md) in the participant’s authorised workspace. Use its credit and approval rules. Start from the current project, approved materials and [design reference](framer-library.md). Keep the private brain separate. A GitHub connection, local Node installation and separate hosting account are optional.
 
+## Run one design review
+
+For new design work, run [selection](../lovable/learnt-business-flow/framer.md) and [comparison and repair](../lovable/learnt-business-flow/design-review.md). Prepare the target before an import or first paid message. Include the imported revision as the first candidate where relevant. Inspect it before requesting further changes. Use [project operations](lovable-access.md#operate-with-the-current-tools) to follow one task through the same draft and [measure the rendered result](../lovable/learnt-business-flow/measure.md). Never assume a rendered preview or reference browser comes with a project connector.
+
 ## Choose the starting point
 
 | Starting point | What to do |
@@ -38,4 +42,4 @@ Keep outbound actions isolated. Run the [draft and release checks](lovable-acces
 4. Verify ownership, live status, certificate, primary domain, root and www behaviour and any old links. Choose the primary domain in the domain settings when needed. Recheck auth callbacks, payment return paths, webhooks, metadata and indexing on the final host. Open the public site signed out and verify one approved end-to-end test in the receiving service. Run a [search visibility review](https://docs.lovable.dev/features/seo-aeo). Keep DNS verification pending until observed.
 5. Record the published revision, working address, domain and DNS owner, prior routing values, confirmed destinations and next review. For future changes verify the preview, publish the reviewed revision again with approval and recheck the public URL. If release fails, follow the approved rollback and verify recovery. Keep the previous site available until cutover succeeds.
 
-[Website studio](../workflows/website-studio.md) · [Lovable domains](https://docs.lovable.dev/features/custom-domain)
+[Website studio](../workflows/website-studio.md) · [Lovable domains](https://docs.lovable.dev/features/custom-domain) · [Facilitator rehearsal](website-rehearsal.md)

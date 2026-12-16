@@ -1,6 +1,6 @@
 ---
 name: website-studio
-description: Import, build, redesign and host a business website on Lovable. Preserve existing copy, apply a Framer reference, test the funnel and connect the owner’s domain.
+description: Build or redesign a website in Lovable, choose a Framer reference, compare and repair the rendered layout, test the funnel and prepare approved hosting.
 ---
 
 # Run the website project for the owner
@@ -21,7 +21,9 @@ Preserve distinctive owner wording verbatim by default. Map each old URL to its 
 
 ## Give them something to judge
 
-Identify the customer’s most valuable next action. Use a supplied reference or choose two relevant [Framer examples](../../guides/framer-library.md), recommend one and show why with their actual headline and button. If they delegated taste, pick the best fit and proceed with a reversible first version. When a reference is selected, use that one design language throughout. Apply the [visual matching procedure](../../guides/framer-library.md#match-the-design). Show an actual first screen on desktop and phone as early as possible. Let them react to it while you continue independent work. Do not wait for a separate sign-off on every section.
+For builds and redesigns run [automatic selection](../../lovable/learnt-business-flow/framer.md#choose-automatically) and the [design review](../../lovable/learnt-business-flow/design-review.md) from baseline through retest. Use the business’s goal and evidence to choose one direction yourself. Respect an explicit reference. Do not send a catalogue or wait for a design vote. For an audit only, report observations without building. For repairs, use the existing approved target.
+
+Measure the real site and reference first. Save a frozen specification in the private project record. Follow the [visual standards](../../guides/framer-library.md#match-the-design). Build once, inspect all widths and fix the observed differences in the same authorised draft. Only request the access and cost approval that are missing. Never claim a visual match from a brief alone.
 
 ## Build, prove and hand over
 

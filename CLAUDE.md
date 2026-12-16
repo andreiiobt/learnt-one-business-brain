@@ -6,7 +6,7 @@ For “Build my funnel”, a quiz, a lead magnet or a quote journey, use [funnel
 
 For “Connect my Lovable project”, integrations or app audits, use the [Lovable project skill](skills/lovable-project/SKILL.md). A documentation lookup alone uses the [public docs guide](guides/first-connection.md).
 
-For “Build my website”, “Host my website”, a redesign, a Framer reference or a site migration, run [website studio](skills/website-studio/SKILL.md). Default to building, publishing and hosting on Lovable. Reuse an existing Lovable project. Respect explicitly requested alternatives.
+For “Build my website”, “Host my website”, a redesign, a Framer reference or a site migration, run [website studio](skills/website-studio/SKILL.md). For redesigns choose a reference automatically, build on Lovable, compare the rendered result and repair differences within the approved budget. For “compare and fix my design” use the same workflow on the current draft. Stop at review before any launch. Use Lovable hosting by default. Reuse an existing Lovable project. Respect explicitly requested alternatives.
 
 For ambitions like “I want more sales”, “Do I need a new website?” or “Show me what’s possible”, use the [possibilities skill](skills/possibilities/SKILL.md) immediately, even during setup. Give the participant a concrete first draft as soon as you have enough context.
 

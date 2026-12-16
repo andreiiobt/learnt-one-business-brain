@@ -4,7 +4,7 @@ Open your private brain in Codex or Claude Code and say **“Connect my Lovable 
 
 The brain handles [technical setup](lovable-access.md) where your tools allow it. Sign in directly with Lovable when asked. Its project connector can act across your accessible workspaces, so check the account and project. Review any proposed credit use, live data changes and release. Your local shortcut is `$learnt-lovable-project` in Codex or `/learnt-lovable-project` in Claude Code.
 
-**Bringing an existing website?** Say **“Build and host my website on Lovable.”** The [website studio](../workflows/website-studio.md) starts from your URL and checks the customer journey before launch.
+**Bringing an existing website?** Say **“Build and host my website on Lovable.”** The [website studio](../workflows/website-studio.md) starts from your URL, chooses a design, checks the preview and repairs issues within your approved budget. You review the result before launch.
 
 ## Extend the site you already like
 
@@ -28,7 +28,7 @@ The brain can guide the project from your local assistant. For the same workflow
 
    `https://github.com/andreiiobt/learnt-one-business-brain/tree/main/lovable/learnt-business-flow`
 
-2. Alternatively choose **Add → Upload ZIP** with the [standalone Lovable skill](https://github.com/andreiiobt/learnt-one-business-brain/releases/latest/download/Learnt.one-Lovable-Skill.zip). Keep your personal brain folder private. Check the skill name and instructions after import.
+2. Alternatively choose **Add → Upload ZIP** with the [standalone Lovable skill](https://github.com/andreiiobt/learnt-one-business-brain/releases/latest/download/Learnt.one-Lovable-Skill.zip). Keep your personal brain folder private. Check the skill name, instructions and four accompanying Markdown files after import.
 3. In the project chat select the skill by typing **/learnt-business-flow** and add your goal. An example is “Review the booking experience and show me which step still depends on a person.” A message inside Lovable can use credits.
 4. Ask the brain to bring back the result using the project connection, or share the short handover in your private brain. The imported skill has no direct access to your local files.
 
