@@ -10,4 +10,4 @@ Open your private copy and say **“Start my brain.”** You can try this withou
 
 If you want to finish your profile first, say **“Let’s finish my introduction.”** Correct the readback. Check that the brain knows which decisions are yours. You can pause and resume with **“Where were we?”**
 
-For an afternoon build, use the [Lovable guide](lovable.md). Before working with customer information, run the [hygiene exercise](../HYGIENE.md#try-a-source-check).
+For the afternoon build, try [a funnel](../workflows/build-funnel.md) and [a staff app](../workflows/build-app.md) using the same Lovable project. Have one participant submit a fictional request and another claim it in the staff view. Check that the ID matches, then retry and count the records. Before working with customer information, run the [hygiene exercise](../HYGIENE.md#try-a-source-check).

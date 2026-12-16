@@ -15,6 +15,8 @@ Open your private brain in Codex or Claude Code. Say **“Build my website.”**
 
 The [website studio](../skills/website-studio/SKILL.md) imports your public site or opens your existing project, checks the copy and reconnects your forms and booking tools. You review a preview before publishing. Your site can launch on a Lovable address. Using your own domain requires a paid Lovable plan. The brain handles [hosting and verification](../guides/website-operator.md) through authorised tools. [Custom domains](https://docs.lovable.dev/features/custom-domain)
 
+**Extend the site** by saying “Build my funnel” or “Build my app.” Reuse this project and carry its design into [customer journeys](build-funnel.md) and [staff or client apps](build-app.md).
+
 **Come back later** and say “Show me my website project.” The [work index](../records/index.md) keeps the site location, design choices, test results and launch history together.
 
 **Shortcuts** are `$learnt-website-studio` in Codex and `/learnt-website-studio` in Claude Code.

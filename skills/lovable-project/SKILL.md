@@ -15,6 +15,8 @@ For a simple connection request, check the conversation and work index for the t
 
 For “connect everything”, trace one complete journey through the tools they already use. Prioritise the first missing handoff that would affect a real customer. Draw the proposed route in one sentence, name the system responsible for each fact and implement the approved connections. Use the [connection recipes](../../guides/lovable-connections.md) and follow the [business flow skill](../../lovable/learnt-business-flow/SKILL.md) directly. It also works inside Lovable. Installation there is optional.
 
+When building a funnel or app, use the [connected build guide](../../guides/connected-build.md). Keep one active build request across skills. Hand the approved brief to Lovable once and resume the same task for checks.
+
 ## Spend credits on the work
 
 1. Inspect the available project, instructions, design system, relevant files, last changes, connector status, errors and approved funnel counts using read tools first. Use only the scope needed. Produce the proposed copy, field mapping and tests locally before starting a paid task. For a review-only request, deliver findings without a build message.

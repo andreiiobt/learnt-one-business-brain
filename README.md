@@ -4,6 +4,8 @@ Introduce yourself, then tell the brain what you’d love to make possible. “I
 
 **[See how a florist could sell flowers through cafés](workflows/possibilities.md)** · [How the brain checks facts and asks before sending](HYGIENE.md)
 
+**Already have a site you love?** Say **“Build my funnel”** or **“Build my app.”** The brain uses your existing Lovable design to connect what visitors do with what your team sees. [Choose a funnel](workflows/build-funnel.md) · [Build an app](workflows/build-app.md)
+
 **Using Lovable?** Say **“Connect my Lovable project.”** Share its name or link. The brain checks what’s already working and follows a customer action through to the tools your team uses. [Get started](guides/lovable.md) · [Use the skill inside Lovable](guides/lovable.md#use-the-skill-inside-lovable)
 
 **Want a new site?** Say **“Build my website.”** Share your current address and review the preview. The brain uses Lovable to build and host the site, checks your funnel and asks before publishing or moving your domain. [Website studio](workflows/website-studio.md) · [Browse Framer designs](guides/framer-library.md)

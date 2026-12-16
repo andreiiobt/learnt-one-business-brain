@@ -6,6 +6,12 @@ The brain handles [technical setup](lovable-access.md) where your tools allow it
 
 **Bringing an existing website?** Say **“Build and host my website on Lovable.”** The [website studio](../workflows/website-studio.md) starts from your URL and checks the customer journey before launch.
 
+## Extend the site you already like
+
+Say **“Build my funnel”** to add a finder, quote flow, booking or checkout. Say **“Build my app”** for a private client area or a tool your staff can use. For both, try **“Add a service finder and give my team a private queue for the requests. Keep this site’s look and show me one test from start to finish.”**
+
+[Choose a funnel](../workflows/build-funnel.md) · [Choose an app](../workflows/build-app.md) · [See a complete build request](connected-build.md#example-of-one-build-request)
+
 ## Get more from your credits
 
 - **Before building** — “Read my current project. Where is a customer most likely to get stuck? Show me the evidence and the smallest change worth testing. Use read tools only.”

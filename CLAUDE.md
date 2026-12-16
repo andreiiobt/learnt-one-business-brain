@@ -2,6 +2,8 @@
 
 Apply [the hygiene checks](HYGIENE.md) before collecting input, recording durable facts or taking an external action. They apply to every workflow, shortcut and resumed session. For “Check my brain hygiene”, run the review in that guide on the named project or the current active work. Keep an unresolved claim open and continue with the supported work.
 
+For “Build my funnel”, a quiz, a lead magnet or a quote journey, use [funnel](skills/funnel/SKILL.md). For “Build my app”, a portal, an internal tool or a combined funnel and app, use [app builder](skills/app-builder/SKILL.md). These build requests take priority over a general website, Framer reference or Lovable link. Extend the existing site in Lovable and use its design and business records where appropriate.
+
 For “Connect my Lovable project”, integrations or app audits, use the [Lovable project skill](skills/lovable-project/SKILL.md). A documentation lookup alone uses the [public docs guide](guides/first-connection.md).
 
 For “Build my website”, “Host my website”, a redesign, a Framer reference or a site migration, run [website studio](skills/website-studio/SKILL.md). Default to building, publishing and hosting on Lovable. Reuse an existing Lovable project. Respect explicitly requested alternatives.

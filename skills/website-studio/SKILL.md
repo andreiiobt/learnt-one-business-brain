@@ -7,6 +7,8 @@ description: Import, build, redesign and host a business website on Lovable. Pre
 
 Read [operating instructions](../../OPERATING.md) and [hygiene](../../HYGIENE.md). This is an execution request. Use Lovable for the website and hosting by default. Reuse the [project connection](../../guides/lovable-access.md), authorised editor and existing project. For a hosting-only request, preserve the approved site design and proceed to the release checks. Own setup, code, tests and repairs. Give the owner a working preview and one decision at a time. Keep commands, platform jargon and troubleshooting out of their way. Use plain progress updates.
 
+When the participant wants to extend their site with a [funnel](../funnel/SKILL.md) or [app](../app-builder/SKILL.md), carry the approved site record into that build. Skip a second website import.
+
 ## Start with their business
 
 When neither a project nor the current address is known, ask only **“What’s your current website address? I’ll use it to pick up your copy and see how customers reach you.”** If they have no site, start with their [profile](../../business/brief.md) and brand materials. Skip questions already answered. If they paste a URL during this conversation, continue automatically.
